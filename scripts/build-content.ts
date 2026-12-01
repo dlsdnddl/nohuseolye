@@ -3,6 +3,7 @@
 //   preview          : CONTENT_MODE=preview — draft/review/published 모두 포함(+검증표·검토메모), 사이트 전체 noindex
 import fs from 'node:fs'
 import path from 'node:path'
+import { execSync } from 'node:child_process'
 import { getCategory } from '../src/data/categories'
 import type { NextQuestion, Post } from '../src/types'
 import { ROOT, readInboundLinks } from './lib/content-lib'
@@ -19,6 +20,20 @@ if (errors.length) {
   process.exit(1)
 }
 
+// 같은 날 발행한 글의 순서: 글 파일이 처음 커밋된 시각(초). 아직 커밋 전이면 빌드 시각(가장 최신).
+// git을 쓸 수 없으면 비워 두고, 목록은 발행일·slug 순으로만 정렬됩니다.
+const firstCommitTime: Record<string, number> = {}
+try {
+  const log = execSync('git log --diff-filter=A --format=%ct --name-only -- content/posts', { cwd: ROOT, encoding: 'utf-8' })
+  let t = 0
+  for (const line of log.split(/\r?\n/)) {
+    if (/^\d+$/.test(line.trim())) t = Number(line.trim())
+    else if (line.trim().endsWith('.md')) firstCommitTime[path.basename(line.trim(), '.md')] ??= t
+  }
+} catch { /* git 없음 */ }
+const buildTime = Math.floor(Date.now() / 1000)
+const hasGit = Object.keys(firstCommitTime).length > 0
+
 const included: Post[] = []
 const inbound: Record<string, NextQuestion[]> = {}
 res.mdPosts.forEach((p, i) => {
@@ -26,6 +41,7 @@ res.mdPosts.forEach((p, i) => {
   if (!include) return
   const copy: Post = { ...p }
   if (mode === 'production') delete copy.review // 검토 메모는 운영 번들에 넣지 않음
+  if (hasGit) copy.publishOrder = firstCommitTime[p.slug] ?? buildTime
   included.push(copy)
   for (const ib of readInboundLinks(res.raws[i])) {
     ;(inbound[ib.from] ||= []).push({ question: ib.question, href: `/${p.category}/${p.slug}`, contentType: 'related-article', description: ib.description })

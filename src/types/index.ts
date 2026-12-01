@@ -33,6 +33,7 @@ export interface Post {
   image?: PostImage              // 대표 이미지 + alt
   review?: PostReviewNotes       // 검토용 메모 (미리보기 빌드에서만 포함)
   shortTitle?: string            // 푸터·좁은 영역용 짧은 제목
+  publishOrder?: number          // 같은 발행일 글 사이 순서(빌드 시 git 최초 커밋 시각, 미커밋=빌드 시각)
 }
 
 export type PostStatus = 'draft' | 'review' | 'published'

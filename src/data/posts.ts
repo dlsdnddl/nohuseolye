@@ -42,6 +42,12 @@ export const getPostBySlug = (slug: string): Post | undefined => posts.find(p =>
 
 export const getPostsByCategory = (category: string): Post[] => posts.filter(p => p.category === category)
 
+/** 최신 발행순(발행일 → 같은 날이면 나중에 올린 글 → slug). 카테고리 목록에 사용 */
+export const byNewest = (a: Post, b: Post) =>
+  b.publishedAt.localeCompare(a.publishedAt) ||
+  (b.publishOrder ?? 0) - (a.publishOrder ?? 0) ||
+  a.slug.localeCompare(b.slug)
+
 export const getFeaturedPosts = (): Post[] => posts.filter(p => p.featured)
 
 export const getPostsBySituation = (situation: string): Post[] => posts.filter(p => p.situation === situation)

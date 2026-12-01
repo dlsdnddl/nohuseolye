@@ -10,7 +10,7 @@ import { PostCard } from './components/PostCard'
 import { ArticlePage } from './pages/ArticlePage'
 import { CategoryPage } from './pages/CategoryPage'
 import { ReviewIndex, ReviewDetail } from './pages/ReviewPage'
-import { posts, indexablePosts, getPostBySlug, isPreview, latestUpdate } from './data/posts'
+import { posts, indexablePosts, getPostBySlug, isPreview, latestUpdate, byNewest } from './data/posts'
 import { categories, getCategory } from './data/categories'
 import { verificationSheets } from './generated/content'
 import { SITE_URL, SITE_NAME, articleJsonLd, postPath, postCanonical, xmlEscape, toRfc822 } from './lib/seo'
@@ -213,7 +213,7 @@ const comingSoonPage = (label: string) => (c: any) => {
 for (const cat of categories) {
   app.get(`/${cat.slug}`, (c) => {
     if (!isPreview && cat.state !== 'open') return comingSoonPage(cat.label)(c)
-    const catPosts = posts.filter(p => p.category === cat.slug)
+    const catPosts = posts.filter(p => p.category === cat.slug).sort(byNewest)
     const pinned = (cat.pinned ?? []).map(slug => getPostBySlug(slug)).filter(Boolean) as typeof posts
     const otherHubs = categories
       .filter(o => o.slug !== cat.slug && (isPreview || o.state === 'open'))
