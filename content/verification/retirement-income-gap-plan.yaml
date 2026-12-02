@@ -1,0 +1,43 @@
+slug: retirement-income-gap-plan
+checkedAt: 2026-12-02
+rows:
+  - item: "고령층(55~79세) 가장 오래 근무한 일자리 그만둔 비중 69.5%, 그만둘 당시 평균 53.0세, 그만둔 이유(사업부진 등 24.9%, 건강 22.1%, 가족 돌봄 15.2%), 장래 근로 희망 69.2%, 희망 근로 연령 73.6세"
+    value: "국가데이터처 「2026년 5월 경제활동인구조사 고령층 부가조사 결과」 보도자료(2026-08-05 게시) 요약문"
+    agency: "국가데이터처"
+    document: "2026년 5월 경제활동인구조사 고령층 부가조사 결과"
+    url: "https://mods.go.kr/board.es?act=view&bid=210&list_no=446335&mid=a10301010000"
+    effectiveDate: "2026-08-05"
+    checkedAt: 2026-12-02
+    result: verified
+  - item: "국민연금 납부예외: 사업 중단·실직·휴직 등으로 낼 수 없으면 그 기간 미납 가능, 그 기간은 가입기간에 미산입 / 추납 대상에 납부예외 기간 포함"
+    value: "국민연금법 제91조제1항·제2항, 제92조제1항제2호 [시행 2026.10.20.]"
+    agency: "국가법령정보센터"
+    document: "국민연금법 제91조·제92조"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-02
+    result: verified
+  - item: "출생연도별 정상 수령 나이(1961~64년생 63세, 1965~68년생 64세, 1969년생 이후 65세), 조기연금 최대 5년·1년당 6%·평생 유지, 연기 1년 7.2%"
+    value: "국민연금공단 노령연금 안내(출생연도 글 검증표 2026-11-20·22 확인분)"
+    agency: "국민연금공단"
+    document: "노령연금 안내"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do"
+    effectiveDate: "2026-06-17"
+    checkedAt: 2026-11-22
+    result: verified
+  - item: "단계별 제도 조건 요약(실업급여 50세 이상 120~270일, 실업크레딧 60세 미만, 건강보험 임의계속 36개월·2개월 내 신청, IRP 55세·30~50% 감면·60일, 주택연금 55세·12억원, 임의계속가입 65세까지·전액 부담, 기초연금 65세)"
+    value: "각 연결 글(unemployment-benefit-retirement-60, national-pension-credits, health-insurance-dependent-retirement, retirement-pay-irp-pension-vs-lump-sum, housing-pension-calculation, national-pension-voluntary-continued, basic-pension-eligibility)의 공식 자료 확인분을 요약. 이 글에서 새 수치 없음"
+    agency: "국민연금공단·고용노동부·국민건강보험공단·한국주택금융공사"
+    document: "각 연결 글 검증표"
+    url: "https://www.nps.or.kr"
+    effectiveDate: "2026-12-02"
+    checkedAt: 2026-12-02
+    result: partial
+  - item: "출생연도별 소득 공백 기간(53세 퇴직 가정 10·11·12년)"
+    value: "평균 53.0세와 정상 수령 나이로 직접 계산한 단순 비교"
+    agency: "국가데이터처·국민연금공단"
+    document: "직접 계산"
+    url: "https://mods.go.kr/board.es?act=view&bid=210&list_no=446335&mid=a10301010000"
+    effectiveDate: "2026-08-05"
+    checkedAt: 2026-12-02
+    result: partial
