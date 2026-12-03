@@ -1,0 +1,59 @@
+slug: national-pension-premium-2027
+checkedAt: 2026-12-03
+rows:
+  - item: "보험료율: 사업장가입자 본인·사용자 각 2026년 1만분의 475, 2027년 500 … 2032년 625 / 지역·임의·임의계속 2026년 1천분의 95, 2027년 100 … 2032년 125 / 본칙 사업장 각 1천분의 65, 지역 등 1천분의 130"
+    value: "국민연금법 부칙(법률 제20903호) 제4조제1항·제2항, 제88조제3항·제4항 [시행 2026.10.20.]"
+    agency: "국가법령정보센터"
+    document: "국민연금법 제88조, 부칙(법률 제20903호) 제4조"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-03
+    result: verified
+  - item: "기준소득월액 하한 41만원·상한 659만원(2026.7.1~2027.6.30), 이전 40만~637만원, 매년 3월 말 고시·7월부터 1년 적용, 보험료 = 기준소득월액 × 보험료율, 사업장 절반 부담, 1998~2025년 9%"
+    value: "국민연금공단 연금보험료 — 보험료 금액 및 보험료율 탭"
+    agency: "국민연금공단"
+    document: "연금보험료 안내"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2026-12-03
+    result: verified
+  - item: "납부기한: 해당 월의 다음 달 10일"
+    value: "공단 연금보험료 — 보험료 납부기한 탭"
+    agency: "국민연금공단"
+    document: "연금보험료 안내"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2026-12-03
+    result: verified
+  - item: "소득공제: 본인 부담 연금보험료 전액(추납 포함), 사용자 부담분·연체금·반납금 등 제외, 국세청 자동 제공"
+    value: "공단 연금보험료 — 연금보험료에 대한 소득공제 탭(소득세법 제51조의3)"
+    agency: "국민연금공단"
+    document: "연금보험료 안내"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2026-12-03
+    result: verified
+  - item: "지역가입자 보험료 지원: 기준소득월액 80만원 미만·재산 6억원 미만·종합소득(사업·근로 제외) 1,680만원 미만, 50%, 생애 최대 12개월, 실업크레딧·농어업인 지원과 중복 불가, 신청 방법"
+    value: "국민연금법 제100조의4, 공단 연금보험료 — 지역가입자 연금보험료 지원 탭(70만원 66,500원→지원 33,250원 예시는 2026년 9.5% 기준)"
+    agency: "국가법령정보센터·국민연금공단"
+    document: "국민연금법 제100조의4, 연금보험료 안내"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2026-12-03
+    result: verified
+  - item: "추납: 납부기한이 속하는 달의 연금보험료 × 개월 수(기준소득월액은 신청 달) / 2025~2032년 12월에 신청하고 같은 달 납부 시 같은 달 기준소득월액 × 그 해 비율(2026년 12월 1천분의 95)"
+    value: "국민연금법 제92조제3항, 부칙(법률 제21146호, 2025.11.25.) 제3조"
+    agency: "국가법령정보센터"
+    document: "국민연금법 제92조, 부칙(법률 제21146호)"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-03
+    result: verified
+  - item: "금액표(직장 200만~659만원, 지역 41만~659만원, 2026 vs 2027), 지원 예시 2027년 10% 가정, 추납 300만원×24개월 684만원/720만원"
+    value: "기준소득월액 × 보험료율 직접 계산"
+    agency: "국가법령정보센터·국민연금공단"
+    document: "직접 계산"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2026-12-03
+    result: partial
