@@ -121,3 +121,11 @@ rows:
     effectiveDate: "2026-10-26"
     checkedAt: 2026-11-07
     result: partial
+  - item: "2027년 예산 국회 확정(2026.12.2), 기초연금 +1,010억 원: 소득 하위 45%에 2027년 1~3월 물가연동 인상분(1인당 9,090원) 미지급분 소급"
+    value: "보건복지부 보도자료 「보건복지부, 2027년 예산 153조 3,397억 원 확정」(2026-12-03) 본문 '복지안전매트 강화'"
+    agency: "보건복지부"
+    document: "2027년 예산 확정 보도자료"
+    url: "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492776"
+    effectiveDate: "2026-12-02"
+    checkedAt: 2026-12-03
+    result: verified
