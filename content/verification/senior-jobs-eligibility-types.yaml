@@ -81,3 +81,11 @@ rows:
     effectiveDate: "2026-02-01"
     checkedAt: 2026-11-07
     result: verified
+  - item: "2027년 사업 참여자 모집 2026.11.27~12.24(지방정부별 상이), 결과 12월 중순~2027년 1월 초 통보"
+    value: "보건복지부 보도자료 「역대 최대 118만 개 노인일자리 사업에 참여하세요!」(2026-11-26 게시) 본문"
+    agency: "보건복지부"
+    document: "2027년 노인일자리 참여자 모집 보도자료"
+    url: "https://www.mohw.go.kr/board.es?act=view&bid=0027&list_no=1492669&mid=a10503010100"
+    effectiveDate: "2026-11-27"
+    checkedAt: 2026-12-03
+    result: verified
