@@ -1,0 +1,75 @@
+slug: national-pension-early-vs-deferred
+checkedAt: 2026-12-04
+rows:
+  - item: "조기노령연금 요건(가입기간 10년 이상, 소득 있는 업무 미종사, 본인 청구, 평생 지급)"
+    value: "국민연금법 제61조제2항 [시행 2026.10.20. 법률 제22096호]"
+    agency: "국가법령정보센터"
+    document: "국민연금법 제61조"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "조기노령연금 지급률(5년 70%, 4년 76%, 3년 82%, 2년 88%, 1년 94%), 연령도달 다음 달 이후 청구 시 1개월마다 0.5% 가산, 부양가족연금액은 감액 없이 더함"
+    value: "국민연금법 제63조제2항: 부양가족연금액 제외 금액에 1천분의 700·760·820·880·940(청구일이 연령도달일이 속한 달의 다음 달 이후면 1개월마다 1천분의 5 가산)을 곱하고 부양가족연금액을 더함. 공단 예시(1966년생 59세 70% ~ 63세 94%)와 일치"
+    agency: "국가법령정보센터 / 국민연금공단"
+    document: "국민연금법 제63조, 노령연금 안내 — 조기노령연금 연령별 지급률 예시"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "연기연금: 최대 5년, 1개월 0.6%(1년 7.2%) 가산, 전부 또는 50·60·70·80·90% 일부 연기, 부양가족연금액 제외, 물가 조정"
+    value: "국민연금법 제62조제1항~제4항, 공단 노령연금 연기제도 안내('지급개시연령 도달일로부터 5년이 될 때까지', '매 1년당 7.2%(월 0.6%)')"
+    agency: "국가법령정보센터 / 국민연금공단"
+    document: "국민연금법 제62조, 노령연금 안내 — 노령연금 연기제도"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "출생연도별 정상·조기 지급개시연령(1961~64년생 63/58세, 1965~68년생 64/59세, 1969년생~ 65/60세), 연기 최대 나이(정상+5년)"
+    value: "공단 '노령연금 지급연령 상향조정(법률 제8541호 부칙 제8조)' 표. 연기 최대 나이는 연기제도 안내의 '지급개시연령 도달일로부터 5년'에서 산출"
+    agency: "국민연금공단"
+    document: "노령연금 안내 — 노령연금 지급연령 상향조정"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do"
+    effectiveDate: "2026-06-17"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "조기 수령 중 소득(A값 3,193,511원 초과) 시 지급 정지, 신고 의무, 지급정지 신청 후 보험료 납부·재산정"
+    value: "공단 노령연금 안내 — 조기노령연금, 소득이 있는 업무(시행령 제45조), 조기노령연금 지급정지신청(법 제66조제1항제2호)"
+    agency: "국민연금공단"
+    document: "노령연금 안내 — 조기노령연금, 소득이 있는 업무, 지급정지신청"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do"
+    effectiveDate: "2026-06-17"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "정상 수령 후 5년간 소득활동 감액(초과소득월액 200만원 이상, 2026년 A값+200만원 519만원)과 연기 시 연금소득세·건강보험료·기초연금 영향 안내"
+    value: "국민연금법 제63조의2(2025.12.16 개정, 200만원 미만 구간 삭제), 공단 안내 주1)·연기제도 ※ 문구"
+    agency: "국가법령정보센터 / 국민연금공단"
+    document: "국민연금법 제63조의2, 노령연금 안내 — 소득활동에 따른 노령연금액, 노령연금 연기제도"
+    url: "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "60세 기대여명(남 23.7년, 여 28.4년), 출생아 기대수명 83.7년"
+    value: "국가데이터처 2024년 생명표(2025-12-03 발표) 브리핑. 2025년 생명표는 2026년 12월 발표 예정(e-나라지표 입력예정일 2026-12-25) → 발표 후 갱신"
+    agency: "국가데이터처"
+    document: "2024년 생명표 — 부처 브리핑(정책브리핑)"
+    url: "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156732935"
+    effectiveDate: "2025-12-03"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "손익분기 나이표와 누적 수령액 표"
+    value: "지급률·가산률만으로 한 직접 계산. 조기 n년: 정상 수령 후 (1−0.06n)/0.06년(5년 140개월=11년 8개월 … 1년 188개월=15년 8개월). 연기 m개월: 정상 수령 후 m + 166.7개월(5년 226.7개월≈18년 11개월). 월 100만원 가정, 물가·세금·건강보험료·기초연금 연계·이자 미반영 → 본문에 단순 계산 명시. 1967년생 글 손익분기와 일치"
+    agency: "국민연금공단"
+    document: "지급률·가산률 기준 직접 계산"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-04
+    result: partial
+  - item: "조기수령 시 자녀 건강보험 피부양자 자격 영향"
+    value: "2026-11-10 health-insurance-dependent-retirement 검증 내용(연금소득 포함 소득 기준)을 근거로 '영향이 있을 수 있다'로만 서술. 이 글에서 재확인하지 않음 → 본문에 건강보험공단 확인 표기"
+    agency: "국민건강보험공단"
+    document: "피부양자 자격 인정기준(2026-11-10 확인분 인용)"
+    url: "https://www.nhis.or.kr"
+    effectiveDate: "2026-11-10"
+    checkedAt: 2026-12-04
+    result: partial
