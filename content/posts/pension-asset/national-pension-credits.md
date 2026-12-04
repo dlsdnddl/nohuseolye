@@ -40,6 +40,12 @@ inboundLinks:
   - from: national-pension-lump-sum-refund
     question: "출산크레딧으로 10년을 채울 수 있나요?"
     description: "크레딧 포함 120개월이면 연금으로"
+  - from: national-pension-additional-payment
+    question: "추납 말고 출산·군복무 기간도 가입기간으로 쳐주나요?"
+    description: "출산·군복무·실업크레딧 조건 · 인정 개월"
+  - from: national-pension-voluntary-continued
+    question: "출산크레딧·군복무크레딧으로 가입기간을 늘릴 수 있나요?"
+    description: "자녀 수별 인정 개월 · 2027년 변경"
 relatedPosts:
   - national-pension-lump-sum-refund
   - national-pension-additional-payment

@@ -35,6 +35,9 @@ inboundLinks:
   - from: year-end-tax-pension-savings-irp
     question: "퇴직금을 IRP로 받으면 세금이 얼마나 줄어드나요?"
     description: "퇴직소득세 30~50% 감면 · 퇴직금별 계산"
+  - from: unemployment-benefit-retirement-60
+    question: "퇴직금은 IRP에 넣어 연금으로 받는 게 나을까요?"
+    description: "퇴직소득세 30~50% 감면 · 퇴직금별 계산"
 relatedPosts:
   - year-end-tax-pension-savings-irp
   - unemployment-benefit-retirement-60

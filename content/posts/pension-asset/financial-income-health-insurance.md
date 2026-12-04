@@ -45,6 +45,9 @@ inboundLinks:
   - from: health-insurance-premium-adjustment
     question: "예금 이자도 건강보험료에 들어가나요?"
     description: "금융소득 1천만원·2천만원 기준 · 피부양자 주의"
+  - from: health-insurance-dependent-retirement
+    question: "예금 이자·배당이 많으면 피부양자에서 빠지나요?"
+    description: "금융소득 1천만원·2천만원 기준"
 relatedPosts:
   - health-insurance-dependent-retirement
   - health-insurance-premium-adjustment
