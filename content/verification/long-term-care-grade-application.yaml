@@ -1,0 +1,83 @@
+slug: long-term-care-grade-application
+checkedAt: 2026-12-04
+rows:
+  - item: "신청 자격(65세 이상 또는 65세 미만 노인성 질병, 장기요양보험가입자·피부양자·의료급여수급권자), 6개월 이상 일상생활 곤란 시 수급자 판정"
+    value: "노인장기요양보험법 제2조제1호(노인등), 제12조(신청자격), 제15조제2항 [시행 2026.11.27. 법률 제21690호]. 복지부 '소득수준과 상관없이' 안내"
+    agency: "국가법령정보센터 / 보건복지부"
+    document: "노인장기요양보험법 제2조·제12조·제15조, 보건복지부 노인장기요양보험 정책의 이해"
+    url: "https://www.law.go.kr/법령/노인장기요양보험법"
+    effectiveDate: "2026-11-27"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "신청 방법(지사 방문·우편·팩스·인터넷은 65세 이상 또는 갱신, 전화는 갱신만), 대리인 범위, 제출서류, 운영센터 없는 지사 5곳, 장애인 활동지원 제한 주의"
+    value: "국민건강보험공단 '장기요양인정 신청절차' 페이지 원문, 법 제22조(대리)"
+    agency: "국민건강보험공단 / 국가법령정보센터"
+    document: "장기요양인정 신청절차, 노인장기요양보험법 제22조"
+    url: "https://www.nhis.or.kr/static/html/wbda/c/wbdac02.html"
+    effectiveDate: "2026-12-04"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "의사소견서: 등급판정위원회 자료 제출 전까지 제출 가능, 발급의뢰서 절차, 발급비용 본인 20%/10%/지자체 부담, 의뢰서 없이 발급 시 전액 본인(등급 결정 시 청구 가능), 1·2등급 예상 거동불편자 제출 제외, 65세 미만은 진단서 첨부"
+    value: "법 제13조, 시행규칙 제2조·제3조·제4조 [시행 2025.12.12.] 원문"
+    agency: "국가법령정보센터"
+    document: "노인장기요양보험법 제13조, 같은 법 시행규칙 제2조~제4조"
+    url: "https://www.law.go.kr/법령/노인장기요양보험법시행규칙"
+    effectiveDate: "2025-12-12"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "판정 기간 신청일부터 30일, 부득이한 경우 30일 이내 연장·통보, 인정서·개인별장기요양이용계획서 송부. 예시(12/4 신청 → 1/3, 연장 시 2/2)"
+    value: "법 제16조·제17조 원문. 예시 날짜는 30일·60일 직접 계산"
+    agency: "국가법령정보센터"
+    document: "노인장기요양보험법 제16조·제17조"
+    url: "https://www.law.go.kr/법령/노인장기요양보험법"
+    effectiveDate: "2026-11-27"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "방문조사 90개 항목, 영역별 조사 기간(한 달·2주)"
+    value: "국민건강보험공단 '장기요양인정 신청절차' — 조사내용 및 방법 원문"
+    agency: "국민건강보험공단"
+    document: "장기요양인정 신청절차 — 장기요양인정 신청의 조사"
+    url: "https://www.nhis.or.kr/static/html/wbda/c/wbdac02.html"
+    effectiveDate: "2026-12-04"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "인정점수 계산에 직접 쓰는 심신상태 52개 항목(영역별 원점수 → 100점 환산 → 8개 서비스 군 수형분석 합산)"
+    value: "장기요양등급판정기준에 관한 고시 제2조 [시행 2018.8.1. 보건복지부고시 제2018-146호, 국가법령정보센터 현행] 원문"
+    agency: "국가법령정보센터 / 보건복지부"
+    document: "장기요양등급판정기준에 관한 고시 제2조"
+    url: "https://www.law.go.kr/행정규칙/장기요양등급판정기준에관한고시"
+    effectiveDate: "2018-08-01"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "본인부담 재가 15%·시설 20%, 한도 초과분 전액 본인, 기초생활 의료급여 수급자 면제"
+    value: "시행령 제15조의8, 법 제40조제2항·제3항 원문, 복지부 안내(비급여 식재료비·이미용료 본인부담)"
+    agency: "국가법령정보센터 / 보건복지부"
+    document: "노인장기요양보험법 제40조, 시행령 제15조의8"
+    url: "https://www.law.go.kr/법령/노인장기요양보험법"
+    effectiveDate: "2026-11-27"
+    checkedAt: 2026-12-04
+    result: verified
+  - item: "40%·60% 감경 비율(재가 9%·6%, 시설 12%·8%)과 대상(건보료 순위 25% 초과~50% 이하 / 25% 이하, 직장가입자 재산 기준, 건강보험 본인부담 경감 인정자, 의료급여법 제3조제1항제2~9호 수급권자), 공단 자동 적용·확인 불가 시 신청"
+    value: "법 제40조제4항(100분의 60 범위) 원문, 복지부 '최대 60% 경감(시설 8%, 재가 6%)', 법제처 생활법령의 「장기요양 본인부담금 감경에 관한 고시」 제2조·제3조 인용. 고시 원문은 직접 열지 않음"
+    agency: "법제처 / 보건복지부"
+    document: "찾기쉬운 생활법령 — 장기요양급여 본인부담금, 장기요양 본인부담금 감경에 관한 고시(인용)"
+    url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/2038/3-3-1-3/parsed/content.view.html"
+    effectiveDate: "2026-12-04"
+    checkedAt: 2026-12-04
+    result: partial
+  - item: "재가급여 월 한도액 2026년·2027년(1등급 289만 1,400원 ~ 인지지원 70만 200원), 3등급 본인부담 예시(23만 7,945원 / 14만 2,767원 / 9만 5,178원)"
+    value: "보건복지부 2026.10.30 보도자료 붙임 2(2026-11-15 long-term-care-home-benefit-limit-2027 검증분 재사용). 감경 예시는 1,586,300원 × 15%·9%·6% 직접 계산"
+    agency: "보건복지부"
+    document: "2027년도 등급별 재가이용 월 한도액 및 급여유형별 수가(보도자료 붙임 2)"
+    url: "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1492396"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-04
+    result: partial
+  - item: "등급외자 통합돌봄 우선 지원 대상"
+    value: "2026-12-04 integrated-care-application 검증분(보건복지부 통합돌봄 '한 눈에 보기') 인용"
+    agency: "보건복지부"
+    document: "지역사회 통합돌봄 한 눈에 보기 — 우선지원대상자"
+    url: "https://www.mohw.go.kr/menu.es?mid=a60100000000"
+    effectiveDate: "2026-03-27"
+    checkedAt: 2026-12-04
+    result: verified
