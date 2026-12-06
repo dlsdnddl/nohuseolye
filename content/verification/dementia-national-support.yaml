@@ -1,0 +1,99 @@
+slug: dementia-national-support
+checkedAt: 2026-12-06
+rows:
+  - item: "치매조기검진 대상(치매·경도인지장애 진단받지 않은 주민), 1단계 선별검사(치매안심센터)→2단계 진단검사·3단계 감별검사(협약병원), 검사비 지원 만 60세 이상·기준 중위소득 120% 이하, 진단 최대 15만원·감별 최대 8만원(상급종합병원 11만원), 급여 본인부담 실비, 지자체 예산에 따라 기준 달리 정할 수 있음"
+    value: "보건복지부 치매조기검진사업 페이지 원문(최종수정 2024-07-18). 2026-08-03 복지로 보건복지부 제공 카드뉴스의 검사비 수치(15만·8만·11만원, 120%)와 일치"
+    agency: "보건복지부"
+    document: "치매조기검진사업, 보훈의료대상자도 치매안심센터 혜택 적용(8/1~)"
+    url: "https://www.mohw.go.kr/menu.es?mid=a10712010100"
+    effectiveDate: "2026-08-01"
+    checkedAt: 2026-12-06
+    result: verified
+  - item: "1단계 선별검사 비용(무료 범위)"
+    value: "보건복지부 페이지에 무료 여부 명시 없음. 본문은 '센터에서 실시, 무료 범위는 지자체 안내 확인'으로만 씀"
+    agency: "보건복지부"
+    document: "치매조기검진사업"
+    url: "https://www.mohw.go.kr/menu.es?mid=a10712010100"
+    effectiveDate: "2024-07-18"
+    checkedAt: 2026-12-06
+    result: partial
+  - item: "보훈의료대상자 2026.8.1부터 일반 국민과 같은 기준으로 검사비·치료관리비 지원, 보훈·위탁병원 기지원 시 중복 불가"
+    value: "복지로 카드뉴스(등록 2026-08-03, 정보제공 보건복지부) 원문"
+    agency: "보건복지부(복지로)"
+    document: "보훈의료대상자도 치매안심센터 혜택 적용!(8/1~)"
+    url: "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/promotion/1310174_1118.html"
+    effectiveDate: "2026-08-01"
+    checkedAt: 2026-12-06
+    result: verified
+  - item: "치매치료관리비: 약제비·약 처방 당일 진료비 본인부담 월 3만원(연 36만원) 한도, 4가지 기준(만 60세 이상·초로기 가능 / 진단·치매안심센터 등록 / 치료제 복용 / 소득), 건보공단 통해 일괄 지급, 신청 서류 5종, 관할 보건소 제출"
+    value: "생활법령(2026년 치매정책 사업안내 125쪽 인용) + 복지로 2026-08-03 보건복지부 제공 카드뉴스(만 60세 이상·치료제 복용·140%·월 3만원·연 36만원·서류) 일치"
+    agency: "법제처 / 보건복지부"
+    document: "찾기쉬운 생활법령 — 치매치료관리비 지원, 복지로 카드뉴스"
+    url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/854/2-1-1-15/parsed/content.view.html"
+    effectiveDate: "2026-08-01"
+    checkedAt: 2026-12-06
+    result: verified
+  - item: "치료관리비 소득기준 2026년 기준 중위소득 140% 권고(1인 3,589,930원, 2인 5,879,000원), 140% 적용 지역·소득기준 폐지 지역 예시"
+    value: "생활법령 표(2026년 치매정책 사업안내 인용). 사업안내 원문은 직접 열지 않음. 1인 값은 2026 기준 중위소득 2,564,238원×140%와 일치"
+    agency: "법제처"
+    document: "찾기쉬운 생활법령 — 치매치료관리비 지원"
+    url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/854/2-1-1-15/parsed/content.view.html"
+    effectiveDate: "2026-01-01"
+    checkedAt: 2026-12-06
+    result: partial
+  - item: "2027년 기준 중위소득 1인 2,736,042원, 2인 4,480,645원 (2026년 1인 2,564,238원, 2인 4,199,292원)"
+    value: "보건복지부 기준 중위소득 페이지 원문 표"
+    agency: "보건복지부"
+    document: "기준 중위소득"
+    url: "https://www.mohw.go.kr/menu.es?mid=a10708010900"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-06
+    result: verified
+  - item: "2027년 예상 소득기준(120%: 1인 약 328만 3천원·2인 약 537만 7천원 / 140%: 1인 약 383만 459원·2인 약 627만 2,903원), 2026년 120%(약 307만 7천원·503만 9천원)"
+    value: "기준 중위소득×120%·140% 직접 계산. 2027년 비율 유지 여부는 2027년 치매정책 사업안내 발표 후 확인 필요(본문에 '예상' 표시)"
+    agency: "보건복지부(기준 중위소득) / 직접 계산"
+    document: "기준 중위소득"
+    url: "https://www.mohw.go.kr/menu.es?mid=a10708010900"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-06
+    result: partial
+  - item: "치매 환자 장기요양 5등급(45점 이상 51점 미만)·인지지원등급(45점 미만)"
+    value: "노인장기요양보험법 시행령 제7조 — 2026-12-04 long-term-care-grade-application 검증분 재사용"
+    agency: "국가법령정보센터"
+    document: "노인장기요양보험법 시행령 제7조"
+    url: "https://www.law.go.kr/법령/노인장기요양보험법시행령"
+    effectiveDate: "2026-12-04"
+    checkedAt: 2026-12-06
+    result: verified
+  - item: "치매공공후견: 대상(저소득·기초연금 수급, 가족 없음, 후견 필요, 지자체장 인정 예외), 후견심판 청구 절차·비용 지원, 활동비 월 20만원(최대 40만원), 특정후견 원칙, 후견 업무 범위, 치매관리법 제12조의3, 2018.9.20 시행, 신청 치매안심센터"
+    value: "중앙치매센터 치매공공후견 소개·업무 페이지 원문"
+    agency: "중앙치매센터"
+    document: "치매공공후견사업 소개, 공공후견 업무"
+    url: "https://www.nid.or.kr/support/info_custodian1.aspx"
+    effectiveDate: "2026-12-06"
+    checkedAt: 2026-12-06
+    result: verified
+  - item: "치매안심재산관리서비스 시범 2026년 4월 시행, 대상(치매·경도인지장애·경제적 학대위험 기초연금 수급권자, 65세 미만 조기발병 가능, 비수급자 이용료 부담 가능), 관리 재산(현금·주택연금·예적금), 절차, 신청처(국민연금공단·치매안심센터, 1355)"
+    value: "정책브리핑 보건복지부 카드뉴스(2026-04-22) 원문"
+    agency: "보건복지부(정책브리핑)"
+    document: "국가가 함께하는 치매안심재산관리서비스 시작"
+    url: "https://m.korea.kr/multi/visualNewsView.do?newsId=148963186"
+    effectiveDate: "2026-04-22"
+    checkedAt: 2026-12-06
+    result: verified
+  - item: "치매안심재산관리서비스 2028년 본사업 목표"
+    value: "정책브리핑 정책기자단 기사(2026-05-14) 인용. 보건복지부 보도자료 원문은 직접 확인하지 못함"
+    agency: "대한민국 정책브리핑(정책기자단)"
+    document: "국가가 함께하는 치매 어르신의 재산 관리 '치매안심재산관리서비스'"
+    url: "https://m.korea.kr/news/reporterView.do?newsId=148964091"
+    effectiveDate: "2026-05-14"
+    checkedAt: 2026-12-06
+    result: partial
+  - item: "실종 예방: 인식표(치매 환자·만 60세 이상, 치매안심센터), 지문 등 사전등록(치매안심센터·경찰서·안전드림, 182), 행복GPS '21~'27 무상 보급·물량 제한, 배회감지기 대여(장기요양 수급자 등급 무관, 시설급여 제외, 1577-1000), 치매체크 앱, 실종 시 112"
+    value: "중앙치매센터 실종 예방 안내·실종 시 대처 페이지 원문"
+    agency: "중앙치매센터"
+    document: "실종 예방 정보, 실종 시 대처 요령"
+    url: "https://www.nid.or.kr/support/b_infomation.aspx"
+    effectiveDate: "2026-12-06"
+    checkedAt: 2026-12-06
+    result: verified
