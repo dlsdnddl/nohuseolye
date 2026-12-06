@@ -239,7 +239,8 @@ reviewNotes: |
 - 내 노령연금이 얼마인지 → [국민연금 수령액 계산 방법](/pension-asset/national-pension-amount-calculation)
 - 연금 받으면서 일할 때 감액 → [국민연금 받으면서 일하면 깎일까?](/pension-asset/national-pension-income-reduction)
 - 기초연금 자격 → [기초연금 자격조건 2026](/pension-asset/basic-pension-eligibility)
-- 이혼한 배우자의 분할연금, 공무원·사학·군인연금과 국민연금이 겹치는 경우
+- 이혼한 배우자의 연금을 나눠 받는 분할연금 → [국민연금 분할연금 조건·금액·청구 기한](/pension-asset/national-pension-divorce-split-pension)
+- 공무원·사학·군인연금과 국민연금이 겹치는 경우
 
 ## 자주 묻는 질문
 정확한 유족연금액과 선택에 따른 금액 차이는 **국민연금공단(1355)**에서 사망한 분과 본인의 가입 이력으로 확인하세요.
