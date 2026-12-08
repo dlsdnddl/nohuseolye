@@ -94,6 +94,7 @@ export const Footer = () => {
           <div>
             <h4 class="text-white font-semibold text-sm mb-4">사이트 정보</h4>
             <ul class="space-y-2 text-sm">
+              <li><a href="/posts" class="hover:text-white transition-colors">전체 글 목록</a></li>
               <li><a href="/about" class="hover:text-white transition-colors">운영자 소개</a></li>
               <li><a href="/privacy" class="hover:text-white transition-colors">개인정보처리방침</a></li>
               <li><a href="/disclaimer" class="hover:text-white transition-colors">면책 고지</a></li>

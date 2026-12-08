@@ -91,10 +91,14 @@ export const Header = () => {
               </span>
             )
           ))}
+          {/* 모바일: 전체 글 (데스크톱은 오른쪽 보조 링크) */}
+          <a href="/posts" class="sm:hidden relative shrink-0 px-3 py-3 text-sm font-semibold text-gray-500 hover:text-primary-700 transition-colors">
+            전체 글
+          </a>
           {/* 우측 보조 링크 */}
           <div class="ml-auto shrink-0 flex items-center gap-1">
             <a
-              href="/pension-asset"
+              href="/posts"
               class="hidden sm:flex px-4 py-3 text-sm text-gray-500 hover:text-primary-700 transition-colors items-center gap-1"
             >
               <i class="fas fa-list text-xs"></i>

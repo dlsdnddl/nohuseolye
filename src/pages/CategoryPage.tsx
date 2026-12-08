@@ -18,6 +18,8 @@ interface Props {
   posts: Post[]          // 이 카테고리의 공개 글
   pinned: Post[]         // 대표 글(다른 카테고리 글 가능, URL 변경 없음)
   otherHubs: { slug: string; label: string; intro: string }[] // 오픈된 다른 카테고리 허브
+  /** 주제 묶음(src/data/topics.ts). 있으면 "주제별로 보기"로 나눠 보여 줍니다. */
+  topics?: { id: string; label: string; icon: string; posts: Post[] }[] | null
   preview?: boolean
 }
 
@@ -51,7 +53,7 @@ const PostGridCard = ({ post, preview, cross }: { post: Post; preview?: boolean;
   )
 }
 
-export const CategoryPage = ({ category, posts, pinned, otherHubs, preview }: Props) => {
+export const CategoryPage = ({ category, posts, pinned, otherHubs, topics, preview }: Props) => {
   const pinnedSlugs = new Set(pinned.map(p => p.slug))
   const rest = posts.filter(p => !pinnedSlugs.has(p.slug))
   const labelOf = (p: Post) => p.categoryLabel
@@ -81,9 +83,46 @@ export const CategoryPage = ({ category, posts, pinned, otherHubs, preview }: Pr
         </section>
       )}
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {rest.map(post => <PostGridCard key={post.id} post={post} preview={preview} />)}
-      </div>
+      {topics && topics.length > 0 ? (
+        <>
+          <nav id="topics" aria-label="주제별로 보기" class="scroll-mt-28 mb-10 bg-primary-50 border border-primary-100 rounded-2xl p-4 sm:p-5">
+            <p class="text-sm font-bold text-primary-800 mb-3">
+              <i class="fas fa-layer-group mr-1"></i> 주제별로 보기 <span class="font-normal text-primary-700">· 전체 {posts.length}편</span>
+            </p>
+            <div class="flex flex-wrap gap-2">
+              {topics.map(g => (
+                <a
+                  href={`#topic-${g.id}`}
+                  data-link-position="category-topic-chip"
+                  class="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-semibold text-primary-800 bg-white border border-primary-200 rounded-full hover:bg-primary-100 transition-colors"
+                >
+                  <i class={`fas fa-${g.icon} text-xs text-primary-600`}></i>
+                  {g.label}
+                  <span class="text-xs font-normal text-gray-500">{g.posts.length}</span>
+                </a>
+              ))}
+            </div>
+          </nav>
+          {topics.map(g => (
+            <section id={`topic-${g.id}`} class="mb-12 scroll-mt-28" aria-label={g.label}>
+              <div class="flex items-center justify-between gap-3 mb-4 pb-2 border-b border-gray-100">
+                <h2 class="text-xl font-extrabold text-gray-900">
+                  <i class={`fas fa-${g.icon} text-primary-600 mr-2`}></i>{g.label}
+                  <span class="ml-2 text-sm font-semibold text-gray-400">{g.posts.length}편</span>
+                </h2>
+                <a href="#topics" class="shrink-0 text-xs text-gray-400 hover:text-primary-700">주제 목록 ↑</a>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {g.posts.map(post => <PostGridCard key={post.id} post={post} preview={preview} />)}
+              </div>
+            </section>
+          ))}
+        </>
+      ) : (
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {rest.map(post => <PostGridCard key={post.id} post={post} preview={preview} />)}
+        </div>
+      )}
 
       {otherHubs.length > 0 && (
         <section class="mt-14 border-t border-gray-100 pt-8" aria-label="다른 카테고리">

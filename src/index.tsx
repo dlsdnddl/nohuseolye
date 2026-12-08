@@ -9,6 +9,8 @@ import { AdSlot } from './components/AdSlot'
 import { PostCard } from './components/PostCard'
 import { ArticlePage } from './pages/ArticlePage'
 import { CategoryPage } from './pages/CategoryPage'
+import { AllPostsPage } from './pages/AllPostsPage'
+import { groupByTopic } from './data/topics'
 import { ReviewIndex, ReviewDetail } from './pages/ReviewPage'
 import { posts, indexablePosts, getPostBySlug, isPreview, latestUpdate, byNewest } from './data/posts'
 import { categories, getCategory } from './data/categories'
@@ -221,13 +223,38 @@ for (const cat of categories) {
     return c.render(
       <>
         <Header />
-        <CategoryPage category={cat} posts={catPosts} pinned={pinned} otherHubs={otherHubs} preview={isPreview} />
+        <CategoryPage category={cat} posts={catPosts} pinned={pinned} otherHubs={otherHubs} topics={groupByTopic(cat.slug, catPosts)} preview={isPreview} />
         <Footer />
       </>,
       { title: cat.seoTitle, description: cat.seoDescription, canonicalUrl: `${SITE_URL}/${cat.slug}` }
     )
   })
 }
+
+// ─── 전체 글 목록 (/posts) — 헤더 "전체 글" 링크가 가리키는 곳 ─────────────────────
+// 공개된 카테고리의 모든 글을 카테고리 → 주제 묶음(src/data/topics.ts) 순으로 제목만 보여 줍니다.
+app.get('/posts', (c) => {
+  const sections = categories
+    .filter(cat => isPreview || cat.state === 'open')
+    .map(cat => {
+      const list = posts.filter(p => p.category === cat.slug).sort(byNewest)
+      return { category: cat, posts: list, topics: groupByTopic(cat.slug, list) }
+    })
+    .filter(s => s.posts.length > 0)
+  const total = sections.reduce((n, s) => n + s.posts.length, 0)
+  return c.render(
+    <>
+      <Header />
+      <AllPostsPage sections={sections} total={total} />
+      <Footer />
+    </>,
+    {
+      title: '전체 글 목록',
+      description: `노후설계 가이드의 글 ${total}편을 연금·자산, 부모님 돌봄, 집·노후소득, 지원금 분야와 주제별로 한눈에 모았습니다.`,
+      canonicalUrl: `${SITE_URL}/posts`,
+    }
+  )
+})
 
 // ─── 아티클 상세 (모든 카테고리 공통: /:category/:slug) ───────────────────────────────
 // - 글은 자신이 속한 카테고리 URL에서만 200 (다른 카테고리 경로는 301 → 정규 URL: 중복 콘텐츠 방지)
@@ -485,6 +512,7 @@ app.get('/sitemap.xml', (c) => {
   for (const cat of categories.filter(x => x.state === 'open')) {
     entries.push({ url: `/${cat.slug}`, lastmod: latestUpdate(indexablePosts.filter(p => p.category === cat.slug)), changefreq: 'weekly', priority: '0.8' })
   }
+  entries.push({ url: '/posts', lastmod: latestUpdate(indexablePosts), changefreq: 'weekly', priority: '0.6' })
   for (const post of indexablePosts) {
     entries.push({ url: postPath(post), lastmod: post.updatedAt, changefreq: 'monthly', priority: post.featured ? '0.9' : '0.7' })
   }
