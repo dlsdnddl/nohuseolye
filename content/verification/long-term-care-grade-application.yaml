@@ -1,5 +1,5 @@
 slug: long-term-care-grade-application
-checkedAt: 2026-12-04
+checkedAt: 2026-12-08
 rows:
   - item: "신청 자격(65세 이상 또는 65세 미만 노인성 질병, 장기요양보험가입자·피부양자·의료급여수급권자), 6개월 이상 일상생활 곤란 시 수급자 판정"
     value: "노인장기요양보험법 제2조제1호(노인등), 제12조(신청자격), 제15조제2항 [시행 2026.11.27. 법률 제21690호]. 복지부 '소득수준과 상관없이' 안내"
@@ -80,4 +80,12 @@ rows:
     url: "https://www.mohw.go.kr/menu.es?mid=a60100000000"
     effectiveDate: "2026-03-27"
     checkedAt: 2026-12-04
+    result: verified
+  - item: "1·2등급은 재가급여 또는 시설급여, 3~5등급은 재가급여만(주수발자 수발 곤란·주거환경 열악·치매 등 문제행동 중 하나로 등급판정위원회가 시설급여 필요 인정 시 시설급여), 인지지원등급은 주야간보호·단기보호·종일 방문요양·기타재가급여만"
+    value: "장기요양급여 제공기준 및 급여비용 산정방법 등에 관한 고시 제2조제2항·제3항 원문"
+    agency: "국가법령정보센터(보건복지부)"
+    document: "보건복지부고시 제2026-189호"
+    url: "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000285470"
+    effectiveDate: "2026-10-01"
+    checkedAt: 2026-12-08
     result: verified
