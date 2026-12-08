@@ -1,0 +1,75 @@
+slug: senior-benefits-age-65
+checkedAt: 2026-12-08
+rows:
+  - item: "65세 이상 경로우대: 국가·지자체 수송시설과 고궁·능원·박물관·공원 등 무료 또는 할인(법 제26조), 시설 종류·할인율은 별표 1, 이용 시 주민등록증(모바일 포함) 등 신분증 제시(시행령 제19조)"
+    value: "노인복지법 제26조, 시행령 제19조 원문"
+    agency: "국가법령정보센터"
+    document: "노인복지법 [시행 2026.10.2.], 노인복지법 시행령 [시행 2026.1.24.]"
+    url: "https://www.law.go.kr/법령/노인복지법시행령"
+    effectiveDate: "2026-01-24"
+    checkedAt: 2026-12-08
+    result: verified
+  - item: "별표 1 할인율: 새마을호·무궁화호 30%(새마을호 토요일·공휴일 제외, 운임), 통근열차 50%, 수도권 전철·도시철도 무료, 고궁·능원·국공립 박물관·공원·미술관 무료, 국공립 국악원 50% 이상, 국공립 공연장 자체 기획 공연 50%"
+    value: "법제처 찾기쉬운 생활법령정보 표(별표 1 원문 파일은 HWP/PDF라 생활법령 표로 대조)"
+    agency: "법제처"
+    document: "찾기쉬운 생활법령정보 — 노인복지"
+    url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/1963/2-3-1-3/parsed/content.view.html"
+    effectiveDate: "2026-12-08"
+    checkedAt: 2026-12-08
+    result: verified
+  - item: "기초연금 수급자 이동통신요금: 기본료·통화료 합친 청구 이용료의 50% 감면, 이용료 22,000원 한도"
+    value: "법제처 찾기쉬운 생활법령정보(전기통신사업법 시행령 근거)"
+    agency: "법제처"
+    document: "찾기쉬운 생활법령정보 — 노인복지"
+    url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/1963/2-3-1-3/parsed/content.view.html"
+    effectiveDate: "2026-12-08"
+    checkedAt: 2026-12-08
+    result: verified
+  - item: "2026년 기초연금: 선정기준액 단독 247만원·부부 395만 2천원, 단독 월 최대 349,700원, 만 65세 생일이 속한 달의 한 달 전부터 신청 / 신청한 날이 속하는 달부터 지급, 매월 25일"
+    value: "정책브리핑 2026 기초연금 안내, 법제처 생활법령(기초연금법 제14조)"
+    agency: "문화체육관광부 정책브리핑 / 법제처"
+    document: "2026년 기초연금 안내"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148957828"
+    effectiveDate: "2026-01-01"
+    checkedAt: 2026-12-08
+    result: verified
+  - item: "'26-'27절기 어르신 인플루엔자 국가예방접종: 65세 이상, 75세 이상 10.6·70~74세 10.12·65~69세 10.15 순차 시작, 주소지 무관 위탁의료기관·보건소, 신분증 지참"
+    value: "질병관리청 2026.10.2 보도참고자료 원문"
+    agency: "질병관리청"
+    document: "65세 이상 어르신 국가예방접종 다음주부터 순차적 시작"
+    url: "https://www.kdca.go.kr/bbs/kdca/41/312835/artclView.do"
+    effectiveDate: "2026-10-02"
+    checkedAt: 2026-12-08
+    result: verified
+  - item: "65세 이상(2026년 기준 1961.12.31 이전 출생) 폐렴구균 23가(PPSV23) 1회 접종 지원, 65세 이후 접종했으면 추가 불필요, 보건소·위탁의료기관"
+    value: "질병관리청 예방접종도우미 페이지"
+    agency: "질병관리청"
+    document: "65세 이상 성인 폐렴구균 국가예방접종"
+    url: "https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuLv=1&menuCd=135"
+    effectiveDate: "2026-12-08"
+    checkedAt: 2026-12-08
+    result: verified
+  - item: "노인맞춤돌봄서비스: 65세 이상 기초생활수급자·차상위·기초연금수급자 중 독거·조손·고령부부, 기능 저하·인지저하·우울, 고독사·자살 위험 노인 / 장기요양 등 유사중복사업 자격자 제외 / 주소지 읍면동 신청"
+    value: "법제처 생활법령(2026년 노인맞춤돌봄서비스 사업안내 4·28·30쪽 인용)"
+    agency: "법제처 / 보건복지부"
+    document: "2026년 노인맞춤돌봄서비스 사업안내"
+    url: "https://www.easylaw.go.kr/CSA/template/hwp/csm/1963/2-1-1-5/parsed/content.view.html"
+    effectiveDate: "2026-12-08"
+    checkedAt: 2026-12-08
+    result: verified
+  - item: "노인외래정액제: 65세 이상 의원 외래 총진료비 1만 5천원 이하 본인부담 1,500원(초과 구간 10·20·30%)"
+    value: "기존 부모님 병원비 글·언론 보도로 확인, 국민건강보험법 시행령 별표 원문 미대조"
+    agency: "국민건강보험공단 / 언론"
+    document: "미대조"
+    url: "https://www.nocutnews.co.kr/news/6580813"
+    effectiveDate: "2026-12-08"
+    checkedAt: 2026-12-08
+    result: partial
+  - item: "다른 글 검증표 인용: 임플란트 평생 2개·30%, 틀니 7년 1회·30%, 노인일자리 65세(일부 60세)·공익활동형 기초연금 수급자 월 29만원, 에너지바우처 65세 이상 포함 수급 세대, 장기요양 65세 이상 또는 노인성 질병, 치매 검사비 60세, 농지연금 60세, 주택연금 55세, 경로우대 공제 70세, 국민연금 지급 나이 63~65세"
+    value: "senior-implant-denture-insurance, senior-jobs-eligibility-types, energy-voucher-2026, long-term-care-grade-application, dementia-national-support, farmland-pension-eligibility-payment, housing-pension-application-process, national-pension-income-tax, national-pension-age-by-birth-year 검증표"
+    agency: "각 글 검증표"
+    document: "내부 검증표"
+    url: "https://www.law.go.kr/법령/노인복지법"
+    effectiveDate: "2026-12-08"
+    checkedAt: 2026-12-08
+    result: verified
