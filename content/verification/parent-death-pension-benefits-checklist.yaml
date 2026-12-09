@@ -1,0 +1,83 @@
+slug: parent-death-pension-benefits-checklist
+checkedAt: 2026-12-09
+rows:
+  - item: "사망신고: 동거 친족이 사망 사실을 안 날부터 1개월 이내 진단서·검안서 첨부, 친족·동거자 등도 신고 가능, 기간 내 미신고 시 5만원 이하 과태료"
+    value: "가족관계의 등록 등에 관한 법률 제84조·제85조·제122조 원문"
+    agency: "국가법령정보센터"
+    document: "가족관계의 등록 등에 관한 법률 [시행 2026.10.2.]"
+    url: "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290741&efYd=20261002&chrClsCd=010202&ancYnChk=0"
+    effectiveDate: "2026-10-02"
+    checkedAt: 2026-12-09
+    result: verified
+  - item: "국민연금: 수급권이 소멸한 날이 속하는 달까지 지급(제54조①), 미지급 급여는 배우자·자녀·부모·손자녀·조부모·형제자매 순, 같은 순위는 똑같이 나눔, 형제자매는 생계유지 요건, 사망한 날부터 5년 이내 청구(제55조)"
+    value: "국민연금법 제54조·제55조 원문"
+    agency: "국가법령정보센터"
+    document: "국민연금법 [시행 2026.10.20.]"
+    url: "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291347&efYd=20261020&chrClsCd=010202&ancYnChk=0"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-09
+    result: verified
+  - item: "국민연금 사망 신고: 신고의무자가 사망사실을 안 날부터 1개월 이내 사망신고를 하면 공단 신고 생략(제121조②), 미신고·지연 신고로 잘못 받은 급여는 환수하고 이자 가산, 귀책사유 없으면 이자 없음(제57조)"
+    value: "국민연금법 제57조·제121조 원문"
+    agency: "국가법령정보센터"
+    document: "국민연금법 [시행 2026.10.20.]"
+    url: "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291347&efYd=20261020&chrClsCd=010202&ancYnChk=0"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-09
+    result: verified
+  - item: "사망일시금: 유족이 없을 때 배우자·자녀·부모·손자녀·조부모·형제자매·4촌 이내 방계혈족에게 지급, 노령연금 수급권자는 받은 연금액이 반환일시금 상당액보다 적을 때 차액(제80조), 급여 받을 권리 시효 5년(제115조)"
+    value: "국민연금법 제80조·제115조 원문"
+    agency: "국가법령정보센터"
+    document: "국민연금법 [시행 2026.10.20.]"
+    url: "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291347&efYd=20261020&chrClsCd=010202&ancYnChk=0"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-09
+    result: verified
+  - item: "기초연금: 수급권 상실한 날이 속하는 달까지 지급(제14조①), 사망 시 상실(제17조), 사망신고 시 신고한 것으로 봄(제18조②), 미지급 기초연금은 사망 당시 생계를 같이 한 부양의무자(배우자와 직계혈족 및 그 배우자) 청구(제15조), 잘못 지급 시 환수·상계(제19조), 시효 5년(제23조)"
+    value: "기초연금법 원문"
+    agency: "국가법령정보센터"
+    document: "기초연금법 [시행 2025.10.1.]"
+    url: "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276657&efYd=20251001&chrClsCd=010202&ancYnChk=0"
+    effectiveDate: "2025-10-01"
+    checkedAt: 2026-12-09
+    result: verified
+  - item: "미지급 기초연금 지급 순위: 배우자 1순위, 자녀(배우자 포함) 2순위, 부모 3순위, 손자녀(배우자 포함) 4순위"
+    value: "미지급 기초연금 지급청구서 서식 표기(시행령·시행규칙 본문 미대조)"
+    agency: "국가법령정보센터"
+    document: "미지급 기초연금 지급청구서 서식"
+    url: "https://www.law.go.kr/LSW/flDownload.do?flSeq=102474205"
+    effectiveDate: "2026-12-09"
+    checkedAt: 2026-12-09
+    result: partial
+  - item: "상속인은 상속개시 있음을 안 날부터 3월 내 단순승인·한정승인·포기(가정법원 연장 가능), 기간 내 한정승인·포기 안 하거나 상속재산 처분 시 단순승인으로 봄, 상속채무 초과를 중대한 과실 없이 몰랐으면 안 날부터 3개월 내 한정승인"
+    value: "민법 제1019조·제1026조 원문"
+    agency: "국가법령정보센터"
+    document: "민법 [시행 2026.3.17.]"
+    url: "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317&chrClsCd=010202&ancYnChk=0"
+    effectiveDate: "2026-03-17"
+    checkedAt: 2026-12-09
+    result: verified
+  - item: "건강보험 자격은 사망한 날의 다음 날 상실(제10조①), 보험료는 자격을 잃은 날의 전날이 속하는 달까지 징수(제69조②)"
+    value: "국민건강보험법 원문(국가법령정보센터 기본 화면 2027.1.1. 시행본, 두 조문은 현행과 같은 오래된 규정)"
+    agency: "국가법령정보센터"
+    document: "국민건강보험법"
+    url: "https://www.law.go.kr/법령/국민건강보험법"
+    effectiveDate: "2026-12-09"
+    checkedAt: 2026-12-09
+    result: verified
+  - item: "안심상속 원스톱서비스: 사망신고 때 주민센터 동시 신청, 이후 주민센터·정부24 신청, 사망일이 속한 달의 말일부터 1년 이내, 결과 7~20일, 조회 목록(금융거래·국세·4대사회보험료·연금·공제회·토지·건축물·지방세·자동차·어선)"
+    value: "하남시청 안심상속 원스톱서비스 안내. 신청 자격(상속인 범위)은 안내마다 달라 본문은 '주민센터 확인'으로만 표기"
+    agency: "하남시청"
+    document: "안심상속 원스톱서비스"
+    url: "https://www.hanam.go.kr/www/contents.do?key=7065"
+    effectiveDate: "2026-12-09"
+    checkedAt: 2026-12-09
+    result: partial
+  - item: "장기요양 급여 종료·요양기관 본인부담금 정산, 노인일자리 수행기관 연락"
+    value: "일반 안내(노인장기요양보험법 원문 미대조)"
+    agency: "국민건강보험공단"
+    document: "미대조"
+    url: "https://www.law.go.kr/법령/노인장기요양보험법"
+    effectiveDate: "2026-12-09"
+    checkedAt: 2026-12-09
+    result: partial
