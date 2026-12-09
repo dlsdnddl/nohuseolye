@@ -97,3 +97,11 @@ rows:
     effectiveDate: "2026-01-01"
     checkedAt: 2026-11-20
     result: partial
+  - item: "조기노령연금 지급률은 그 나이가 된 달(연령도달일이 속한 달)에 청구한 기준이며, 그 다음 달 이후 청구하면 1개월마다 1천분의 5(0.5%포인트)를 더함. 부양가족연금액을 뺀 금액에 곱함"
+    value: "국민연금법 제63조제2항 원문"
+    agency: "국가법령정보센터"
+    document: "국민연금법 [시행 2026.10.20.] 제63조제2항"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-10-20"
+    checkedAt: 2026-12-09
+    result: verified
