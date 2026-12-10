@@ -78,6 +78,7 @@ export const categoryTopics: Partial<Record<CategoryId, TopicGroup[]>> = {
         'national-pension-income-tax',
         'pension-savings-irp-15-million-tax',
         'year-end-tax-pension-savings-irp',
+        'year-end-tax-parents-dependent-deduction',
       ],
     },
     {
