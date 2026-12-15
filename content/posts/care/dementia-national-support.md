@@ -202,6 +202,7 @@ reviewNotes: |
 - 몸은 비교적 괜찮아도 치매로 돌봄이 필요한 분을 위한 등급이 **5등급과 인지지원등급**입니다.
 - 신청 방법·의사소견서·판정 기간 → [장기요양등급 신청 방법](/care/long-term-care-grade-application)
 - 등급별로 쓸 수 있는 금액 → [2027년 장기요양 재가급여 한도액](/care/long-term-care-home-benefit-limit-2027)
+- 가족이 요양보호사로 치매 부모님을 돌볼 때(문제행동이 있으면 하루 90분까지) → [가족요양보호사 2027](/care/family-caregiver-long-term-care-2027)
 - 등급이 안 나와도 집에서 받을 수 있는 돌봄 → [통합돌봄 신청 방법](/care/integrated-care-application)
 
 ## 5. 치매공공후견 — 도와줄 가족이 없을 때

@@ -236,6 +236,7 @@ reviewNotes: |
 ## 이 글에서 다루지 않는 것
 - 등급 신청 절차와 판정 기준 → [장기요양등급 신청 방법](/care/long-term-care-grade-application)
 - 요양병원 간병비 → [요양병원 간병비 급여화](/care/nursing-hospital-caregiver-cost-coverage)
+- 가족이 요양보호사 자격을 따서 부모님을 돌볼 때 받는 급여(하루 60분·월 20일) → [가족요양보호사 2027](/care/family-caregiver-long-term-care-2027)
 - 2027년 장기요양보험료 인상 등 다른 변경 사항 → [2027년 달라지는 연금·복지 제도](/pension-asset/changes-2027-pension-welfare)
 
 ## 자주 묻는 질문
