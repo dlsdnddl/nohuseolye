@@ -1,0 +1,75 @@
+slug: senior-driver-license-renewal-return
+checkedAt: 2026-12-17
+rows:
+  - item: "갱신 주기: 직전 갱신일 기준 10년(65세 미만), 5년(65세 이상 75세 미만), 3년(75세 이상), 그해 생일 전후 각 6개월 이내(제87조①). 1종·70세 이상 2종은 정기 적성검사(제87조②), 교육·적성검사 미이수 시 갱신 불가(제87조③)"
+    value: "도로교통법 제87조 원문(2025.8.14 개정)"
+    agency: "국가법령정보센터"
+    document: "도로교통법"
+    url: "https://www.law.go.kr/법령/도로교통법"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "75세 이상 교통안전교육: 갱신일 75세 이상은 갱신기간 안에 교육(제73조⑤), 공단 실시, 2시간·5과목, 치매 선별검사 결과(1년 이내) 제출 시 자가진단 대체, 공단 운전능력 진단 받으면 교육 이수로 봄"
+    value: "도로교통법 제73조⑤, 시행규칙 제46조의3·별표 16(개정 2026.2.24) 원문"
+    agency: "국가법령정보센터"
+    document: "도로교통법 시행규칙 [시행 2026.12.3.]"
+    url: "https://www.law.go.kr/법령/도로교통법시행규칙"
+    effectiveDate: "2026-12-03"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "생일 전후 6개월 기간 시행일 2026.1.1, 기존 기간(1.1~12.31) 인정, 갱신 장소, 준비물·사진, 수수료(1종 16,000원·2종 10,000원, 모바일IC 21,000·15,000원), 건강검진 2년 이내 결과로 신체검사 대체, 시력 기준, 대리접수·본인 수령, 75세 이상 치매검사 결과 인지저하 시 진단서"
+    value: "한국도로교통공단 안전운전 통합민원 정기적성검사/면허갱신 안내 원문"
+    agency: "한국도로교통공단"
+    document: "정기적성검사/면허갱신"
+    url: "https://www.safedriving.or.kr/diGuide/selectDiGuide01.do?menuCd=MN-PO-1211"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "기간 경과 과태료: 1종 3만원, 2종 2만원(70세 이상 2종 적성검사 대상 3만원), 1종·70세 이상 2종은 만료일 다음 날부터 1년 경과 시 취소, 취소 후 5년 내 재응시 시 신체검사·학과만, 연기 사유 해소 후 3개월"
+    value: "한국도로교통공단 안내 원문(과태료 근거 도로교통법 제160조②7·8호)"
+    agency: "한국도로교통공단"
+    document: "정기적성검사/면허갱신 — 의무위반 시 처벌사항"
+    url: "https://www.safedriving.or.kr/diGuide/selectDiGuide01.do?menuCd=MN-PO-1211"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "자진 반납하면 운전면허 취소(제93조①20호)"
+    value: "도로교통법 제93조 원문"
+    agency: "국가법령정보센터"
+    document: "도로교통법"
+    url: "https://www.law.go.kr/법령/도로교통법"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "서울시 2026: 70세 이상(1956.12.31 이전 출생) 20만원 선불 교통카드, 1.28부터 35,211명 선착순, 동 주민센터 반납과 동시 수령, 최초 1회, 분실 시 운전경력증명서, 경찰서 반납 후엔 취소결정통지서"
+    value: "서울시 교통분야 누리집 공지(2026.1.27) 원문"
+    agency: "서울특별시"
+    document: "운전면허 반납 어르신 20만원 교통카드 지원"
+    url: "https://news.seoul.go.kr/traffic/archives/516087"
+    effectiveDate: "2026-01-27"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "인천시 2026: 2.2~12.31, 만 65세 이상, 최초 1회 10만원 인천e음카드, 실제 운전 증빙 시 10만원 추가(총 20만원), 선착순, 행정복지센터 방문"
+    value: "인천시 교통·도로 누리집(2026.2.5 갱신) 원문"
+    agency: "인천광역시"
+    document: "운전면허 자진반납"
+    url: "https://www.incheon.go.kr/traffic/TR020201"
+    effectiveDate: "2026-02-05"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "2027년 지자체 반납 지원 사업(금액·대상·시작일)"
+    value: "2026년 12월 17일 현재 공고 없음 → 2027년 공고 후 갱신"
+    agency: "서울특별시·인천광역시"
+    document: "-"
+    url: "https://news.seoul.go.kr/traffic/archives/516087"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: partial
+  - item: "고령자 조건부 운전면허: 법령 조항 없음, 시행 시기 미정(논의 중)"
+    value: "도로교통법 원문에 고령자 조건부 면허 조항 없음 확인. 경찰청 추진 일정 공식 원문은 미확인"
+    agency: "국가법령정보센터 / 언론 보도"
+    document: "도로교통법"
+    url: "https://www.law.go.kr/법령/도로교통법"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: partial
