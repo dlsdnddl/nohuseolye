@@ -190,83 +190,6 @@ export const ArticlePage = ({ post, preview = false }: ArticlePageProps) => {
           {/* 인아티클 하단 광고 — slotId: 애드센스 '노후설계-본문하단' 광고 단위 ID */}
           <AdSlot type="rectangle" id="article-bottom-ad" slotId="8161719756" className="my-8" />
 
-          {/* 공식 출처 */}
-          {post.sources && post.sources.length > 0 && (
-            <div class="bg-gray-50 border border-gray-200 rounded-xl p-5 mb-8">
-              <h3 class="text-sm font-bold text-gray-600 mb-3 flex items-center gap-2">
-                <i class="fas fa-landmark text-gray-500"></i> 공식 출처 및 참고 자료
-              </h3>
-              <ul class="space-y-2">
-                {post.sources.map(source => (
-                  <li key={source.url}>
-                    <a
-                      href={source.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="flex items-center gap-2 text-sm text-primary-600 hover:underline"
-                    >
-                      <i class="fas fa-external-link-alt text-xs text-gray-400"></i>
-                      {source.title ? `${source.name} — ${source.title}` : source.name}
-                    </a>
-                    {(source.effectiveDate || source.accessedAt) && (
-                      <p class="text-xs text-gray-400 ml-5">
-                        {source.effectiveDate ? `시행·기준 ${source.effectiveDate}` : ''}
-                        {source.effectiveDate && source.accessedAt ? ' · ' : ''}
-                        {source.accessedAt ? `확인일 ${source.accessedAt}` : ''}
-                      </p>
-                    )}
-                  </li>
-                ))}
-              </ul>
-              <p class="text-xs text-gray-400 mt-3">
-                ※ 본 글의 모든 수치는 위 공식 자료를 기반으로 작성되었으며 참고용입니다.
-              </p>
-            </div>
-          )}
-
-          {/* ─── 노후자금 충분지수 진단 CTA ─── */}
-          <div class="my-8 bg-gradient-to-r from-primary-700 to-primary-600 rounded-2xl p-6 text-white">
-            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-              <div>
-                <p class="text-primary-200 text-xs font-semibold mb-1">🔍 무료 · 1분 진단</p>
-                <h3 class="text-lg font-extrabold mb-1">내 노후자금, 지금 충분한가요?</h3>
-                <p class="text-primary-200 text-sm">국민연금 예상 수령액과 노후자금 충분지수를<br class="hidden sm:block"/> 나이·납부기간·소득 입력만으로 바로 확인하세요.</p>
-              </div>
-              <a
-                href="/"
-                class="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 bg-white text-primary-800 font-bold text-sm rounded-xl hover:bg-primary-50 transition-colors shadow-lg whitespace-nowrap"
-              >
-                <i class="fas fa-chart-pie"></i> 지금 진단하기
-              </a>
-            </div>
-          </div>
-
-          {/* 공유 버튼 */}
-          <div class="border-t border-gray-100 pt-6 mb-8">
-            <p class="text-sm font-semibold text-gray-600 mb-3">이 글이 도움이 됐다면 공유해 주세요</p>
-            <div class="flex flex-wrap gap-3">
-              <button
-                id="kakao-share-btn"
-                class="flex items-center gap-2 px-4 py-2 bg-yellow-400 hover:bg-yellow-300 text-yellow-900 font-semibold text-sm rounded-lg transition-colors"
-              >
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.69 2 11.25c0 2.91 1.82 5.47 4.58 6.96L5.5 21.5l4.32-2.89c.71.1 1.44.14 2.18.14 5.52 0 10-3.69 10-8.25S17.52 3 12 3z"/></svg>
-                카카오톡 공유
-              </button>
-              <button
-                onclick="copyLink()"
-                class="flex items-center gap-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-sm rounded-lg transition-colors"
-              >
-                <i class="fas fa-link"></i> 링크 복사
-              </button>
-              <button
-                onclick="window.print()"
-                class="flex items-center gap-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-sm rounded-lg transition-colors"
-              >
-                <i class="fas fa-print"></i> 인쇄
-              </button>
-            </div>
-          </div>
-
           {/* FAQ 아코디언 */}
           {post.faq && post.faq.length > 0 && (
             <section class="mb-8">
@@ -346,6 +269,83 @@ export const ArticlePage = ({ post, preview = false }: ArticlePageProps) => {
               </div>
             </section>
           )}
+
+          {/* ─── 노후자금 충분지수 진단 CTA ─── */}
+          <div class="my-8 bg-gradient-to-r from-primary-700 to-primary-600 rounded-2xl p-6 text-white">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div>
+                <p class="text-primary-200 text-xs font-semibold mb-1">🔍 무료 · 1분 진단</p>
+                <h3 class="text-lg font-extrabold mb-1">내 노후자금, 지금 충분한가요?</h3>
+                <p class="text-primary-200 text-sm">국민연금 예상 수령액과 노후자금 충분지수를<br class="hidden sm:block"/> 나이·납부기간·소득 입력만으로 바로 확인하세요.</p>
+              </div>
+              <a
+                href="/"
+                class="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 bg-white text-primary-800 font-bold text-sm rounded-xl hover:bg-primary-50 transition-colors shadow-lg whitespace-nowrap"
+              >
+                <i class="fas fa-chart-pie"></i> 지금 진단하기
+              </a>
+            </div>
+          </div>
+
+          {/* 공식 출처 */}
+          {post.sources && post.sources.length > 0 && (
+            <div class="bg-gray-50 border border-gray-200 rounded-xl p-5 mb-8">
+              <h3 class="text-sm font-bold text-gray-600 mb-3 flex items-center gap-2">
+                <i class="fas fa-landmark text-gray-500"></i> 공식 출처 및 참고 자료
+              </h3>
+              <ul class="space-y-2">
+                {post.sources.map(source => (
+                  <li key={source.url}>
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-sm text-primary-600 hover:underline"
+                    >
+                      <i class="fas fa-external-link-alt text-xs text-gray-400"></i>
+                      {source.title ? `${source.name} — ${source.title}` : source.name}
+                    </a>
+                    {(source.effectiveDate || source.accessedAt) && (
+                      <p class="text-xs text-gray-400 ml-5">
+                        {source.effectiveDate ? `시행·기준 ${source.effectiveDate}` : ''}
+                        {source.effectiveDate && source.accessedAt ? ' · ' : ''}
+                        {source.accessedAt ? `확인일 ${source.accessedAt}` : ''}
+                      </p>
+                    )}
+                  </li>
+                ))}
+              </ul>
+              <p class="text-xs text-gray-400 mt-3">
+                ※ 본 글의 모든 수치는 위 공식 자료를 기반으로 작성되었으며 참고용입니다.
+              </p>
+            </div>
+          )}
+
+          {/* 공유 버튼 */}
+          <div class="border-t border-gray-100 pt-6 mb-8">
+            <p class="text-sm font-semibold text-gray-600 mb-3">이 글이 도움이 됐다면 공유해 주세요</p>
+            <div class="flex flex-wrap gap-3">
+              <button
+                id="kakao-share-btn"
+                class="flex items-center gap-2 px-4 py-2 bg-yellow-400 hover:bg-yellow-300 text-yellow-900 font-semibold text-sm rounded-lg transition-colors"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.69 2 11.25c0 2.91 1.82 5.47 4.58 6.96L5.5 21.5l4.32-2.89c.71.1 1.44.14 2.18.14 5.52 0 10-3.69 10-8.25S17.52 3 12 3z"/></svg>
+                카카오톡 공유
+              </button>
+              <button
+                onclick="copyLink()"
+                class="flex items-center gap-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-sm rounded-lg transition-colors"
+              >
+                <i class="fas fa-link"></i> 링크 복사
+              </button>
+              <button
+                onclick="window.print()"
+                class="flex items-center gap-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-sm rounded-lg transition-colors"
+              >
+                <i class="fas fa-print"></i> 인쇄
+              </button>
+            </div>
+          </div>
 
         </main>
 
