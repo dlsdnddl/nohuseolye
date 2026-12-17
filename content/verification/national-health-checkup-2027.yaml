@@ -1,0 +1,83 @@
+slug: national-health-checkup-2027
+checkedAt: 2026-12-17
+rows:
+  - item: "일반건강검진 대상: 직장가입자, 세대주인 지역가입자, 20세 이상 지역가입자, 20세 이상 피부양자(법 제52조). 2년마다 1회 이상, 사무직에 종사하지 않는 직장가입자는 1년에 1회(시행령 제25조①)"
+    value: "국민건강보험법 제52조, 같은 법 시행령 제25조① 원문"
+    agency: "국가법령정보센터"
+    document: "국민건강보험법, 국민건강보험법 시행령"
+    url: "https://www.law.go.kr/법령/국민건강보험법시행령"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-15
+    result: verified
+  - item: "2027년 대상은 홀수 해 출생자(짝수 해에는 짝수년생, 홀수 해에는 홀수년생)"
+    value: "정책브리핑 정책기자단 기사(2026.3.20)·공단 안내. 법령 문구가 아닌 공단 운영 기준이라 원문 미확인"
+    agency: "대한민국 정책브리핑"
+    document: "국가건강검진, 출생 연도로 대상자 정해져"
+    url: "https://www.korea.kr/news/reporterView.do?newsId=148961043"
+    effectiveDate: "2026-03-20"
+    checkedAt: 2026-12-17
+    result: partial
+  - item: "일반건강검진 비용은 공단 전액 부담(제12조①), 해당연도 실시(제8조①), 의료급여 2년마다(제8조③), 신분증 지참(제9조③), 결과 15일 이내 통보(제10조)"
+    value: "건강검진 실시기준 원문"
+    agency: "보건복지부(국가법령정보센터)"
+    document: "건강검진 실시기준 [보건복지부고시 제2026-6호, 시행 2026.1.7.]"
+    url: "https://www.law.go.kr/행정규칙/건강검진실시기준"
+    effectiveDate: "2026-01-07"
+    checkedAt: 2026-12-15
+    result: verified
+  - item: "나이별 추가 항목: B형간염 40세, C형간염 56세, 골밀도 54·60·66세 여성, 폐기능 56·66세, 인지기능 66세 이상 2년마다(KDSQ-C), 노인신체기능 66·70·80세, 생활습관평가 40·50·60·70세, 치면세균막 40세, 정신건강 연대별 1회, 이상지질혈증 남 24세·여 40세 이상 4년마다"
+    value: "건강검진 실시기준 별표 1 원문(법령정보센터 별표 뷰어)"
+    agency: "보건복지부(국가법령정보센터)"
+    document: "건강검진 실시기준 별표 1"
+    url: "https://www.law.go.kr/행정규칙/건강검진실시기준"
+    effectiveDate: "2026-01-07"
+    checkedAt: 2026-12-15
+    result: verified
+  - item: "출생연도별 2027년 나이 = 2027 − 출생연도(연 나이 기준 적용 여부)"
+    value: "직접 계산. 공단 안내 원문의 나이 기준 미대조"
+    agency: "직접 계산"
+    document: "-"
+    url: "https://www.law.go.kr/행정규칙/건강검진실시기준"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: partial
+  - item: "암검진 나이·주기: 위암 40세 이상 2년, 간암 40세 이상 고위험군 6개월, 대장암 50세 이상 1년, 유방암 40세 이상 여성 2년, 자궁경부암 20세 이상 여성 2년, 폐암 54~74세 고위험군 2년"
+    value: "암관리법 시행령 별표 1 원문"
+    agency: "국가법령정보센터"
+    document: "암관리법 시행령 [시행 2026.1.2.]"
+    url: "https://www.law.go.kr/법령/암관리법시행령"
+    effectiveDate: "2026-01-02"
+    checkedAt: 2026-12-15
+    result: verified
+  - item: "암검진 본인부담: 지원 대상(의료급여수급권자, 보험료 하위 50%) 외에는 공단 90%·수검자 10%, 자궁경부암·대장암은 공단 전액(제10·11조). 위·대장 2단계 다음 연도 1월 말까지(제6조). 대장내시경 후 5년 되는 해의 전년도까지 검진 받은 것으로 봄(제4조③2호)"
+    value: "암검진 실시기준 원문"
+    agency: "보건복지부(국가법령정보센터)"
+    document: "암검진 실시기준 [보건복지부고시 제2025-220호, 시행 2026.1.1.]"
+    url: "https://www.law.go.kr/행정규칙/암검진실시기준"
+    effectiveDate: "2026-01-01"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "흉부 방사선 검사 50세 이상으로 조정, 20~49세는 고위험 직업군(70개 직종), 고시 개정 등 준비 거쳐 2027년부터 시행 예정"
+    value: "보건복지부 2025.12.31 보도자료 원문. 2027년 고시 개정본은 미확인"
+    agency: "보건복지부"
+    document: "국가건강검진 '흉부 방사선 검사' 대상 50세 이상으로 조정"
+    url: "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&act=view&list_no=1488455"
+    effectiveDate: "2025-12-31"
+    checkedAt: 2026-12-17
+    result: partial
+  - item: "제4차 건강검진 종합계획: 노인신체기능검사 악력 추가, 대장암 검진 대장내시경 도입, 폐암 검진 대상 확대(시행 시기 미정)"
+    value: "정책브리핑 2026.6.30 브리핑 원문"
+    agency: "대한민국 정책브리핑"
+    document: "제4차 건강검진 종합계획 관련 브리핑"
+    url: "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156768891"
+    effectiveDate: "2026-06-30"
+    checkedAt: 2026-12-17
+    result: verified
+  - item: "전년도 미수검자 추가신청(다음 해 공단 누리집·앱·1577-1000, 직장가입자는 사업장 신청)"
+    value: "언론·블로그 안내만 확인, 공단 공식 원문 미확인 → 본문 '공단 확인 필요'"
+    agency: "국민건강보험공단(미확인)"
+    document: "-"
+    url: "https://www.nhis.or.kr"
+    effectiveDate: "2026-12-17"
+    checkedAt: 2026-12-17
+    result: partial
