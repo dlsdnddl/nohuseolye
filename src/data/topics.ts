@@ -86,6 +86,7 @@ export const categoryTopics: Partial<Record<CategoryId, TopicGroup[]>> = {
       label: '건강보험료',
       icon: 'notes-medical',
       slugs: [
+        'health-insurance-long-term-care-premium-2027',
         'health-insurance-dependent-retirement',
         'health-insurance-premium-adjustment',
         'financial-income-health-insurance',
