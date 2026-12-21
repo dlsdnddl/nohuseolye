@@ -95,7 +95,7 @@ export const categoryTopics: Partial<Record<CategoryId, TopicGroup[]>> = {
       id: 'retire',
       label: '퇴직금·은퇴 준비',
       icon: 'briefcase',
-      slugs: ['retirement-income-gap-plan', 'retirement-pay-irp-pension-vs-lump-sum', 'retirement-5years-checklist'],
+      slugs: ['retirement-income-gap-plan', 'retirement-age-65-extension-by-birth-year', 'retirement-pay-irp-pension-vs-lump-sum', 'retirement-5years-checklist'],
     },
   ],
 }

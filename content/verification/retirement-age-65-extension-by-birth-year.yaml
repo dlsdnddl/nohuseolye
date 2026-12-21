@@ -1,0 +1,59 @@
+slug: retirement-age-65-extension-by-birth-year
+checkedAt: 2026-12-21
+rows:
+  - item: "현행 법정 정년 60세 이상(60세 미만으로 정하면 60세로 봄), 정년퇴직자 재고용은 노력 의무"
+    value: "고령자고용법 제19조·제21조 원문 [시행 2022.6.10, 법률 제18921호]"
+    agency: "국가법령정보센터"
+    document: "고용상 연령차별금지 및 고령자고용촉진에 관한 법률"
+    url: "https://www.law.go.kr/법령/고용상연령차별금지및고령자고용촉진에관한법률"
+    effectiveDate: "2022-06-10"
+    checkedAt: 2026-12-21
+    result: verified
+  - item: "법안: 2026.12.3 소병훈의원 등 62인 발의(의안번호 2223544), 제19조 정년 65세, 부칙 제1조 시행 2027.7.1, 제4조 연도별 정년(~2028 60, 2029~30 61, 2031~32 62, 2033~34 63, 2035~36 64, 2037~ 65)"
+    value: "국회입법예고 법률안 원문 PDF"
+    agency: "국회"
+    document: "고용상 연령차별금지 및 고령자고용촉진에 관한 법률 일부개정법률안(의안번호 2223544)"
+    url: "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_D7C39F002EEC4E48BFFF35C3ADF761"
+    effectiveDate: "2026-12-03"
+    checkedAt: 2026-12-21
+    result: verified
+  - item: "법안 재고용: 2028.1.1 정년 도달자부터(부칙 제3조), 원칙 재고용·예외 사유, 1년 이상, 3개월 전 안내, 30일 전 서면 통지, 근로자 거부 시 이행 간주, 노동위원회 구제 3개월(제21조의3), 재고용 조항 2037.12.31까지(부칙 제2조)"
+    value: "국회입법예고 법률안 원문 PDF"
+    agency: "국회"
+    document: "의안번호 2223544 제21조·제21조의3·부칙"
+    url: "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_D7C39F002EEC4E48BFFF35C3ADF761"
+    effectiveDate: "2026-12-03"
+    checkedAt: 2026-12-21
+    result: verified
+  - item: "법안 임금체계: 직무·직위 재설계·근로시간 조정·임금체계 개편 조치와 근로자대표 성실 협의(제19조의2), 취업규칙 변경 특례(과반 의견 청취, 2036.12.31까지, 제19조의3)"
+    value: "국회입법예고 법률안 원문 PDF"
+    agency: "국회"
+    document: "의안번호 2223544 제19조의2·제19조의3"
+    url: "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_D7C39F002EEC4E48BFFF35C3ADF761"
+    effectiveDate: "2026-12-03"
+    checkedAt: 2026-12-21
+    result: verified
+  - item: "국민연금 의무 가입 60세 미만, 받는 나이 1965~1968년생 64세·1969년생 이후 65세"
+    value: "국민연금법 제6조, 부칙(법률 제8541호) 제8조 — 기존 출생연도 글과 같은 근거"
+    agency: "국가법령정보센터"
+    document: "국민연금법"
+    url: "https://www.law.go.kr/법령/국민연금법"
+    effectiveDate: "2026-12-21"
+    checkedAt: 2026-12-21
+    result: verified
+  - item: "출생연도별 정년·정년 해·재고용 포함 나이, 국민연금까지 공백(1967~1973년생)"
+    value: "법안 부칙 제3·4조로 직접 계산(언론 보도 1969~1972년생 62~65세와 일치). 회사 정년 기준일에 따라 달라질 수 있음"
+    agency: "직접 계산"
+    document: "-"
+    url: "https://pal.assembly.go.kr/napal/search/lgsltpaSearch/view.do?lgsltPaId=PRC_D7C39F002EEC4E48BFFF35C3ADF761"
+    effectiveDate: "2026-12-21"
+    checkedAt: 2026-12-21
+    result: partial
+  - item: "국회 심사 상황: 기후에너지환경노동위원회 계류, 연내 처리 무산, 정부안 없음"
+    value: "파이낸셜뉴스 2026.12.20 보도"
+    agency: "언론 보도"
+    document: "연내 처리 물 건너간 정년연장"
+    url: "https://fnnews.com/news/202612201814001931"
+    effectiveDate: "2026-12-20"
+    checkedAt: 2026-12-21
+    result: partial
