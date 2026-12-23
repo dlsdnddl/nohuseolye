@@ -1,0 +1,51 @@
+slug: telemedicine-2026-seniors-guide
+checkedAt: 2026-12-23
+rows:
+  - item: "비대면진료 2026.12.24 시행, 대면진료 원칙, 비대면 허용 요건(같은 의료기관·같은 증상 대면진료 기록, 거주 지역, 희귀질환자 등), 의원급 원칙, 의사 거부 가능, 환자가 지정한 약국으로 처방전 전송"
+    value: "의료법 제34조의2 원문([시행일: 2026. 12. 24.])"
+    agency: "국가법령정보센터"
+    document: "의료법"
+    url: "https://www.law.go.kr/법령/의료법"
+    effectiveDate: "2026-12-24"
+    checkedAt: 2026-12-23
+    result: verified
+  - item: "비대면진료 준수사항: 설명·동의, 마약류·오남용 우려 의약품 처방 제한, 시각적 확인이 필요하면 화상, 타인 명의 금지, 의료기관별 비율 제한"
+    value: "의료법 제34조의3 원문([시행일: 2026. 12. 24.])"
+    agency: "국가법령정보센터"
+    document: "의료법"
+    url: "https://www.law.go.kr/법령/의료법"
+    effectiveDate: "2026-12-24"
+    checkedAt: 2026-12-23
+    result: verified
+  - item: "약국 외 의약품 인도 대상: 섬·벽지 거주자, 장기요양급여 수급자, 등록장애인, 제1·2급 감염병 환자, 희귀질환자"
+    value: "의료법 제34조의5 원문([시행일: 2026. 12. 24.])"
+    agency: "국가법령정보센터"
+    document: "의료법"
+    url: "https://www.law.go.kr/법령/의료법"
+    effectiveDate: "2026-12-24"
+    checkedAt: 2026-12-23
+    result: verified
+  - item: "재진(6개월 안 같은 의료기관·같은 증상) 지역·처방일수 제한 없음, 초진은 주민등록 주소지·실거주지와 같은 시·도, 7일 이내 처방·환자당 연 1회 30일, 희귀질환·제1형 당뇨·장애인 예외, 계도기간 6개월"
+    value: "보건복지부 발표(정책브리핑 2026.12.21). 의료법 시행규칙 개정 원문은 법령정보센터에서 미확인"
+    agency: "대한민국 정책브리핑(보건복지부)"
+    document: "비대면진료 12월 24일부터 본격 시행"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148978400"
+    effectiveDate: "2026-12-21"
+    checkedAt: 2026-12-23
+    result: partial
+  - item: "이용 6단계(신청→본인·대상 확인→설명·동의→진료→약국 지정·처방전 발송→수령), 신청 방법(전화·누리집·앱), 실거주지 건보공단 등록, 대리수령(이장·관리인·지인·이웃)"
+    value: "보건복지부 이용 안내 카드뉴스 원문"
+    agency: "대한민국 정책브리핑(보건복지부)"
+    document: "비대면진료 이용 안내"
+    url: "https://www.korea.kr/multi/visualNewsView.do?newsId=148978581"
+    effectiveDate: "2026-12-23"
+    checkedAt: 2026-12-23
+    result: verified
+  - item: "정식 시행 후 진료비(본인부담금) 기준"
+    value: "공식 원문 미확인. 본문에 금액 쓰지 않고 '병원 확인 필요'로 안내"
+    agency: "보건복지부"
+    document: "확인 못 함"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148978400"
+    effectiveDate: "2026-12-21"
+    checkedAt: 2026-12-23
+    result: partial
