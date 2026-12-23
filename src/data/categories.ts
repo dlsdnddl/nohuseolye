@@ -70,9 +70,9 @@ export const categories: CategoryConfig[] = [
   {
     id: 'support',
     slug: 'support',
-    label: '지원금',
+    label: '지원혜택',
     intro: '50~70대가 신청할 수 있는 에너지바우처·노인일자리·건강보험 혜택 등 공공 지원제도를 대상·금액·신청방법 중심으로 정리합니다.',
-    seoTitle: '지원금 가이드 — 50~70대 공공 지원제도와 신청방법',
+    seoTitle: '지원혜택 가이드 — 50~70대 공공 지원제도와 신청방법',
     seoDescription: '에너지바우처, 노인일자리, 임플란트·틀니 건강보험 등 50~70대가 받을 수 있는 공공 지원제도를 공식 자료 기준으로 안내합니다.',
     state: 'open',
     minPosts: MIN_PUBLISHED_TO_OPEN,

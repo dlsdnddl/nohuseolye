@@ -250,7 +250,7 @@ app.get('/posts', (c) => {
     </>,
     {
       title: '전체 글 목록',
-      description: `노후설계 가이드의 글 ${total}편을 연금·자산, 부모님 돌봄, 집·노후소득, 지원금 분야와 주제별로 한눈에 모았습니다.`,
+      description: `노후설계 가이드의 글 ${total}편을 연금·자산, 부모님 돌봄, 집·노후소득, 지원혜택 분야와 주제별로 한눈에 모았습니다.`,
       canonicalUrl: `${SITE_URL}/posts`,
     }
   )
