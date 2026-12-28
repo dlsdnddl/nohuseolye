@@ -1,0 +1,67 @@
+slug: outpatient-300-visits-copay-90
+checkedAt: 2026-12-28
+rows:
+  - item: "외래진료 본인부담 90% 기준 연 365회 초과 → 연 300회 초과, 2027년 1월 1일 시행"
+    value: "국민건강보험법 시행령 일부개정령(대통령령 제36675호, 2026.9.15 공포) 개정문 '별표 2 제5호의2 각 목 외의 부분 본문 및 같은 호 다목4) 중 365회를 각각 300회로', 부칙 제1조제2호 '별표 2 제5호의2의 개정규정: 2027년 1월 1일'"
+    agency: "국가법령정보센터"
+    document: "국민건강보험법 시행령 [시행 2027.1.1.] 개정문·부칙·제정개정이유"
+    url: "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20270101&ancYnChk=0"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-28
+    result: verified
+  - item: "300회 초과 시 초과 외래진료 요양급여비용 총액의 90% 부담, 예외(아동복지법 아동, 모자보건법 임산부, 장애인·희귀난치성질환등·중증질환자·이에 준해 불가피한 사람 중 장관 고시 대상), 제1호·제3호(너목 제외)·제4호에 우선 적용"
+    value: "국민건강보험법 시행령 별표 2 제5호의2(2027.1.1 시행본 PDF 원문)"
+    agency: "국가법령정보센터"
+    document: "국민건강보험법 시행령 별표 2 본인일부부담금의 부담률 및 부담액"
+    url: "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20270101&ancYnChk=0"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-28
+    result: verified
+  - item: "외래 본인부담률: 의원 30%, 병원(동) 40%, 종합병원(동) 50%, 상급종합병원 진찰료+60%, 65세 이상 의원 소액 정액은 보건복지부령 금액"
+    value: "국민건강보험법 시행령 별표 2 제1호나목 표(2027.1.1 시행본)"
+    agency: "국가법령정보센터"
+    document: "국민건강보험법 시행령 별표 2 제1호나목"
+    url: "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20270101&ancYnChk=0"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-28
+    result: verified
+  - item: "301회째부터 90%, 예외(아동·임산부·산정특례 중증장애인·중증·희귀·중증난치질환 해당 질환 치료), 그 밖은 과다의료이용심의위원회 심의, 2025년 300회 초과 7,765명(이용자 약 4,840만 명, 평균 344.7회), 1인당 17.9회(OECD 6.6회), 요양급여내역 확인시스템 12.24 CT·MRI 우선"
+    value: "정책브리핑 '내년부터 외래진료 연 300회 넘으면 본인부담률 90% 적용'(보건복지부, 9월 8일 국무회의 의결)"
+    agency: "보건복지부(대한민국 정책브리핑)"
+    document: "내년부터 외래진료 연 300회 넘으면 본인부담률 90% 적용"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148971555"
+    effectiveDate: "2026-09-09"
+    checkedAt: 2026-12-28
+    result: verified
+  - item: "요양급여내역 확인시스템 업무 심사평가원 위탁, 2026년 12월 24일 시행"
+    value: "시행령 제18조의5 신설, 부칙 제1조제1호 '제18조의5 및 별표 4의3 제1호너목의2: 2026년 12월 24일'"
+    agency: "국가법령정보센터"
+    document: "국민건강보험법 시행령 개정문·부칙"
+    url: "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20270101&ancYnChk=0"
+    effectiveDate: "2026-12-24"
+    checkedAt: 2026-12-28
+    result: verified
+  - item: "횟수 산정 기준(1.1~12.31, 약 처방일수·입원일수 제외), 미납 본인부담금 공단 사후 징수, 의료기관 자격조회로 안내, 앱 경로(건강iN → 나의건강관리 → 진료 및 투약정보)"
+    value: "정책브리핑 2024.7.1(365회 도입 당시 안내). 300회 시행 후 세부 산정 기준 고시·현행 앱 메뉴는 대조하지 못함"
+    agency: "보건복지부(대한민국 정책브리핑)"
+    document: "과잉의료 막는다…연 365회 초과 외래진료 90% 본인부담"
+    url: "https://www.korea.kr/news/customizedNewsView.do?newsId=148930935"
+    effectiveDate: "2024-07-01"
+    checkedAt: 2026-12-28
+    result: partial
+  - item: "예외 대상 고시 원문(산정특례 해당 질환 치료·산정특례 중증장애인 범위)"
+    value: "정책브리핑 2024.7.1·2026.9.9 설명이 서로 일치하나 장관 고시 원문은 대조하지 못함"
+    agency: "보건복지부(대한민국 정책브리핑)"
+    document: "내년부터 외래진료 연 300회 넘으면 본인부담률 90% 적용"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148971555"
+    effectiveDate: "2026-09-09"
+    checkedAt: 2026-12-28
+    result: partial
+  - item: "1회 본인부담 예시(의원 2만원 6,000→18,000원, 병원 4만원 16,000→36,000원, 종합병원 8만원 40,000→72,000원, 50회 추가 시 60만원)"
+    value: "별표 2 기관별 비율(동 지역 일반 환자)로 직접 계산, 약값 제외"
+    agency: "직접 계산"
+    document: "국민건강보험법 시행령 별표 2 기준 계산"
+    url: "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20270101&ancYnChk=0"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-28
+    result: partial
