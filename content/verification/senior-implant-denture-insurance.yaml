@@ -1,91 +1,83 @@
 slug: senior-implant-denture-insurance
-checkedAt: 2026-11-08
+checkedAt: 2026-12-30
 rows:
-  - item: "임플란트 대상 연령·부위·횟수"
-    value: "만 65세 이상 건강보험 가입자·피부양자, 부분 무치악(완전 무치악 제외), 평생 2개(의학적 불가피 중단 시 개수 미포함), 상·하악 구분 없이 모든 치식. 시행 2014.7.1(75세→70세→2016.7.1 이후 65세)"
-    agency: "국민건강보험공단"
-    document: "임플란트 건강보험 적용 안내 / 임플란트 Q&A"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0221.html"
-    effectiveDate: "2016-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "임플란트 급여 재료와 급여 제외 사례(지르코니아 급여 반영)"
-    value: "급여: 분리형 식립재료 + 보철재료 PFM crown 또는 지르코니아 crown(복지부 고시 제2025-23호, 2025.2.1 시행). 급여 제외: 관골 식립, 일체형 식립재료 등 공단 안내 사례, 부가수술(골이식·상악동거상술)·맞춤형 지대주는 비급여. 공단 안내 페이지·Q&A PDF는 PFM만 급여로 적혀 있어 복지부 발표를 우선 적용"
+  - item: "치아가 하나도 없는 65세 이상(완전 무치악) 임플란트 확대와 평생 2개"
+    value: "2027.1.1부터 65세 이상 완전 무치악도 평생 2개 급여. 위·아래턱 합산 평생 개수로 이미 2개를 급여받았으면 다른 턱이 완전 무치악이어도 추가 불가. 2027.1.1 이후 사전등록 후 시술 시작분만 해당, 그 전에 비급여로 진행 중이면 등록·급여 불가. 매년 약 7만 명, 1인당 약 230만 원 혜택 예상"
     agency: "보건복지부"
-    document: "치과 임플란트 보철재료 확대 및 치아 우식검사 급여 확대(2024 제25차 건정심 보도자료) / 고시 제2025-23호 치협 안내"
-    url: "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1484121&tag=&nPage=1"
-    effectiveDate: "2025-02-01"
-    checkedAt: 2026-11-08
-    result: verified
-  - item: "임플란트 본인부담률"
-    value: "건강보험 30%(본인부담상한제 제외), 차상위 희귀난치성질환자 10%, 만성질환자 등 20%, 의료급여 1종 10%·2종 20%"
-    agency: "국민건강보험공단"
-    document: "임플란트 건강보험 적용 안내"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0221.html"
-    effectiveDate: "2016-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "임플란트 진료 단계·재시술·유지관리·기관 이동"
-    value: "3단계(진단·치료계획, 고정체 식립, 보철수복). 골유착 실패 시 2단계 재시술 1회(수가 50%). 보철 장착 후 3개월 이내 진찰료만, 3개월 초과 유지관리 비급여. 1단계 시작 후 다른 요양기관 이동 불가(중단 시 진행 단계까지 비용). 부분틀니와 중복급여 허용"
-    agency: "국민건강보험공단"
-    document: "임플란트 Q&A"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0221_2.pdf"
-    effectiveDate: "2016-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "사전등록(치과가 요양기관정보마당으로 등록, 의료급여는 관할 시·군·구)"
-    value: "치과 병·의원이 사전등록 신청(환자 대행). 의료급여 수급권자는 관할 시·군·구에서만 가능"
-    agency: "국민건강보험공단"
-    document: "임플란트·틀니 Q&A"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0221_2.pdf"
-    effectiveDate: "2016-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "틀니 대상·종류·시행일·주기"
-    value: "만 65세 이상. 완전틀니 레진상 2012.7.1·금속상 2015.7.1, 부분틀니 2013.7.1(클라스프 유지형 금속상). 1악당 7년에 1회, 구강상태 심각 변화 시 의학적 소견 있으면 추가 1회. 어태치먼트·텔레스코픽·임플란트 피개의치 등 특수 틀니 제외"
-    agency: "국민건강보험공단"
-    document: "틀니 건강보험 적용 안내 / 틀니 Q&A"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0217.html"
-    effectiveDate: "2015-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "틀니 본인부담률"
-    value: "건강보험 30%(본인부담상한제 적용), 차상위 희귀난치 5%·만성 15%, 의료급여 1종 5%·2종 15%. 임시틀니 급여(본인부담 30%)"
-    agency: "국민건강보험공단"
-    document: "틀니 건강보험 적용 안내"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0217.html"
-    effectiveDate: "2015-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "틀니 진료 단계·재제작·유지관리·무상보상"
-    value: "완전 1~5단계, 부분 1~6단계. 환자 귀책 분실·파손 재제작 비급여, 일부 파절 수리 급여. 유지관리 급여(첨상 연 1회 등 항목별 연간 횟수 제한), 본인부담 30%(차상위 5%/15%, 의료급여 1종 5%/2종 15%). 무상 사후점검 장착 후 3개월 이내 최대 6회(진찰료만)"
-    agency: "국민건강보험공단"
-    document: "틀니 Q&A"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0217_2.pdf"
-    effectiveDate: "2015-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "임플란트/틀니 본인부담률 혼용 여부"
-    value: "임플란트 의료급여 1종 10%·2종 20%, 틀니 5%·15%로 서로 다름. 본문에서 표를 분리하고 경고 문구를 둠"
-    agency: "국민건강보험공단"
-    document: "임플란트 / 틀니 안내"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0221.html"
-    effectiveDate: "2016-07-01"
-    checkedAt: 2026-11-07
-    result: verified
-  - item: "2027년 1월 완전 무치악 임플란트 지원 확대(의결, 시행 전)"
-    value: "2026.9.8 제15차 건정심 의결: 2027.1월부터 치아가 없는 만 65세 이상도 임플란트 2개 지원(약 7만 명, 1인당 약 228만 원 지원 예상). 기존 건강보험 완전틀니 수혜 완전 무치악 환자는 틀니 지원 후 7년 경과 후부터. 현재(2026.11)는 시행 전이므로 본문에서 '현재 제외 / 2027.1 확대 예정'으로 구분, 세부 고시 기준은 단정하지 않음"
-    agency: "보건복지부"
-    document: "건강보험 보장 수준 높아진다(2026.9.8 보도자료, 건강보험 보장 1단계 혁신방안)"
-    url: "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1491824&tag=&nPage=1"
+    document: "2027년부터 치아 없는 어르신에게도 임플란트 2개 지원(2026.12.30 보도자료) 및 붙임 Q&A 2·3 / 고시 제2026-297호"
+    url: "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1493404&tag=&nPage=1"
     effectiveDate: "2027-01-01"
-    checkedAt: 2026-11-08
+    checkedAt: 2026-12-30
     result: verified
-  - item: "임플란트 본인부담상한제 제외 문구의 2027 이후 유지 여부"
-    value: "공단 Q&A는 임플란트 본인부담상한제 미적용이라고 안내. 2027 확대 후 변경 여부는 확인되지 않아 본문은 '공단 안내 기준'으로만 서술하고 단정하지 않음(본문 '다루지 않는 것'에 상한제 한도액 제외)"
-    agency: "국민건강보험공단"
-    document: "임플란트 안내 / 틀니 Q&A"
-    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0221.html"
-    effectiveDate: "2016-07-01"
-    checkedAt: 2026-11-08
+  - item: "의료급여 적용일(2027.2.1)"
+    value: "의료급여는 완전 무치악 확대와 1단계 후 의료기관 이동 모두 2027.2.1부터 적용. 건강보험(1.1)과 다름"
+    agency: "보건복지부"
+    document: "치과임플란트 급여 관련 질의응답(2027.1, 고시 제2026-297호 첨부)"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-02-01"
+    checkedAt: 2026-12-30
+    result: verified
+  - item: "완전틀니 7년 조건과 예외"
+    value: "건강보험 완전틀니를 받은 같은 턱은 7년 이내 임플란트 급여 원칙적 불가. 예외: 구강상태 심각 변화로 새 틀니가 불가피하다는 의학적 소견, 천재지변 등 부득이한 재제작. 예외는 공단 지사에 등록신청서·치료계획서 접수 후 시술. 부분틀니를 급여로 제작한 턱은 임플란트 급여 가능(틀니 질의응답 Q13)"
+    agency: "보건복지부"
+    document: "보도자료 붙임 Q&A 1 / 치과임플란트·틀니 질의응답(2027.1)"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
+    result: verified
+  - item: "임플란트 2027년 총액과 단계별 금액"
+    value: "치과 병·의원 기준 행위수가 1,383,120원(1단계 138,310 / 2단계 594,740 / 3단계 650,070) + 식립재료 상한 92,570~204,630원 = 1,475,690~1,587,750원"
+    agency: "보건복지부"
+    document: "치과임플란트 급여 관련 질의응답(2027.1)"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
+    result: verified
+  - item: "임플란트 본인부담금 계산(1개·2개·부분틀니 병행)"
+    value: "직접 계산. 1개: 1,475,690~1,587,750원 × 30% = 442,707~476,325원. 2개: 885,414~952,650원. 2개 + 부분틀니 512,400원 = 1,397,814~1,465,050원. 종합병원 등은 종별 점수가 달라 더 높을 수 있음(본문 표기)"
+    agency: "보건복지부"
+    document: "치과임플란트·틀니 질의응답(2027.1) 금액 기준 계산"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
+    result: partial
+  - item: "자격별 본인부담률과 본인부담상한제"
+    value: "임플란트: 건강보험 30%, 차상위 희귀난치·중증 10%·만성 20%, 의료급여 1종 10%·2종 20%, 본인부담상한제 미적용. 틀니: 건강보험 30%, 차상위 5%·15%, 의료급여 1종 5%·2종 15%, 건강보험만 상한제 적용(의료급여는 상한제·보상제 미적용)"
+    agency: "보건복지부"
+    document: "틀니 급여 관련 질의응답(2027.1) 45쪽 비교표"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
+    result: verified
+  - item: "비급여 항목과 임플란트 시술 전체 비급여 사례"
+    value: "부가수술(골이식·상악동거상술 등)과 맞춤형 지대주는 해당 항목만 비급여. PFM·지르코니아 외 보철, 일체형 식립재료, 관골 식립, 피개의치(오버덴처)는 시술 전체 비급여. 임플란트 2개 후 클라스프 유지형 부분틀니는 급여 가능. 지르코니아는 2025.2.1부터 급여"
+    agency: "보건복지부"
+    document: "치과임플란트 질의응답(2027.1) / 2024년 제25차 건정심 보도자료(지르코니아)"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
+    result: verified
+  - item: "치과 이동 1회와 사전등록"
+    value: "1단계 후 개인 사유(이사·변심 등) 이동은 1회 가능, 새 기관 1단계는 전액 본인부담, 2단계부터 급여. 폐업 등은 별도 예외. 건강보험 사전등록은 치과 전산 또는 공단 지사(방문·우편·팩스), 의료급여는 7일 이내 시·군·구 제출 또는 치과가 요양기관정보마당으로 신청. 본인 해지는 평생 개수에 포함, 의학적으로 불가피한 중단은 제외"
+    agency: "보건복지부"
+    document: "보도자료 붙임 Q&A 4 / 치과임플란트 질의응답(2027.1)"
+    url: "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1493404&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
+    result: verified
+  - item: "임플란트 사후관리와 재시술"
+    value: "보철 장착 후 3개월 이내 진찰료만, 이후 보철 관련 유지관리 비급여, 임플란트 주위염 등 치료는 급여. 골유착 실패 시 2단계 재시술 1회(수가 50%)"
+    agency: "보건복지부"
+    document: "치과임플란트 급여 관련 질의응답(2027.1)"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
+    result: verified
+  - item: "틀니 기준과 2027년 금액"
+    value: "65세 이상, 1악당 7년에 1회. 치과의원 기준 레진상 완전틀니 1,404,050원(본인부담 421,200원), 금속상 1,628,050원(488,400원), 부분틀니 1,708,160원(512,400원). 클라스프 유지형만 급여, 귀금속 비급여. 부분틀니 후 무치악이 되면 기간과 관계없이 완전틀니 급여. 환자 귀책 재제작 비급여, 수리는 급여. 장착 후 3개월 이내 6회 진찰료만. 개인 사유 진료 중 기관 이동 불가"
+    agency: "보건복지부"
+    document: "틀니 급여 관련 질의응답(2027.1) Q1~Q13, Q31, Q43"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493401&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-30
     result: verified
