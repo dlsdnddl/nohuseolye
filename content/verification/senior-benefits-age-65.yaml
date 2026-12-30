@@ -58,13 +58,13 @@ rows:
     checkedAt: 2026-12-08
     result: verified
   - item: "노인외래정액제: 65세 이상 의원 외래 총진료비 1만 5천원 이하 본인부담 1,500원(초과 구간 10·20·30%)"
-    value: "기존 부모님 병원비 글·언론 보도로 확인, 국민건강보험법 시행령 별표 원문 미대조"
-    agency: "국민건강보험공단 / 언론"
-    document: "미대조"
-    url: "https://www.nocutnews.co.kr/news/6580813"
-    effectiveDate: "2026-12-08"
-    checkedAt: 2026-12-08
-    result: partial
+    value: "시행규칙 별표 3(개정 2018.6.29) 원문: 15,000원 이하 1,500원, 20,000원 이하 10%, 25,000원 이하 20%, 초과 30%(시행령 별표 2). 2027년 초진 본인부담 4,200원은 senior-clinic-copay-2027 계산"
+    agency: "국가법령정보센터"
+    document: "국민건강보험법 시행규칙 별표 3, 시행령 별표 2"
+    url: "https://www.law.go.kr/법령/국민건강보험법시행규칙"
+    effectiveDate: "2018-06-29"
+    checkedAt: 2026-12-30
+    result: verified
   - item: "다른 글 검증표 인용: 임플란트 평생 2개·30%, 틀니 7년 1회·30%, 노인일자리 65세(일부 60세)·공익활동형 기초연금 수급자 월 29만원, 에너지바우처 65세 이상 포함 수급 세대, 장기요양 65세 이상 또는 노인성 질병, 치매 검사비 60세, 농지연금 60세, 주택연금 55세, 경로우대 공제 70세, 국민연금 지급 나이 63~65세"
     value: "senior-implant-denture-insurance, senior-jobs-eligibility-types, energy-voucher-2026, long-term-care-grade-application, dementia-national-support, farmland-pension-eligibility-payment, housing-pension-application-process, national-pension-income-tax, national-pension-age-by-birth-year 검증표"
     agency: "각 글 검증표"
