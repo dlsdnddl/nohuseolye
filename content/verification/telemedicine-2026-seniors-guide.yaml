@@ -1,5 +1,5 @@
 slug: telemedicine-2026-seniors-guide
-checkedAt: 2026-12-23
+checkedAt: 2026-12-31
 rows:
   - item: "비대면진료 2026.12.24 시행, 대면진료 원칙, 비대면 허용 요건(같은 의료기관·같은 증상 대면진료 기록, 거주 지역, 희귀질환자 등), 의원급 원칙, 의사 거부 가능, 환자가 지정한 약국으로 처방전 전송"
     value: "의료법 제34조의2 원문([시행일: 2026. 12. 24.])"
@@ -41,11 +41,27 @@ rows:
     effectiveDate: "2026-12-23"
     checkedAt: 2026-12-23
     result: verified
-  - item: "정식 시행 후 진료비(본인부담금) 기준"
-    value: "공식 원문 미확인. 본문에 금액 쓰지 않고 '병원 확인 필요'로 안내"
+  - item: "비대면진찰료 2027년 금액(의원 초진 21,210원·재진 14,030원)"
+    value: "가-1-2 비대면진찰료 의원 초진 BB154 219.82점·재진 BB254 145.44점 × 점수당 96.5원(고시 제2026-217호). 재진 14,030원은 질의응답 청구 예시와 일치. 평일 18시(토 13시)~익일 09시·공휴일·토 09~13시 기본진찰료 30% 가산, 진료 개시 시각 기준"
     agency: "보건복지부"
-    document: "확인 못 함"
-    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148978400"
-    effectiveDate: "2026-12-21"
-    checkedAt: 2026-12-23
+    document: "고시 제2026-262호(2026.12.17) 제1장 가-1-2 비대면진찰료"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1492994&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-31
+    result: verified
+  - item: "비대면진료 건강보험 적용 조건과 본인부담 기준"
+    value: "같은 기관에서 월(1일~말일) 2회까지 급여, 초과분은 약제비 포함 전액 본인부담. 외래 본인부담률 및 부담액 적용. 상급종합병원 진찰료 전액 본인부담. 대리인 진료 시 산정 불가. 중단 후 당일 내원 시 진찰료 1회. 2027.1.1 진료분부터"
+    agency: "보건복지부"
+    document: "고시 제2026-307호, 비대면진료 수가 관련 질의응답"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493418&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-31
+    result: verified
+  - item: "비대면진료 본인부담금 계산표(65세 이상·미만)"
+    value: "직접 계산. 국민건강보험법 시행규칙 별표 3(65세 이상 구간)·시행령 별표 2(의원 30%, 100원 미만 제외) 적용. 65세 이상 재진 1,500·초진 4,200원, 65세 미만 4,200·6,300원. 가산 시 65세 이상 1,700·7,800원, 65세 미만 5,100·7,800원"
+    agency: "보건복지부"
+    document: "고시 제2026-262호 금액에 본인부담 기준 적용"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1492994&tag=&nPage=1"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2026-12-31
     result: partial
