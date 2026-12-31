@@ -252,7 +252,7 @@ reviewNotes: |
 ## 이 글에서 다루지 않는 것
 - 내 가입기간과 소득으로 계산한 예상 연금액 → [국민연금 예상 수령액 계산](/pension-asset/national-pension-amount-calculation)
 - 출생연도별 생월별 첫 지급 달 → [1967년생 조기수령](/pension-asset/early-pension-1967), [1968년생 조기수령](/pension-asset/early-pension-1968)
-- 2027년 연금액 물가 인상률(2027년 1월 발표 예정)
+- 2027년에 연금이 얼마나 오르는지 → [2027년 국민연금 인상률](/pension-asset/national-pension-increase-2027)
 
 ## 자주 묻는 질문
 내 연금액과 정확한 신청 시점은 **국민연금공단(1355)**에서 상담받을 수 있습니다.

@@ -180,7 +180,7 @@ reviewNotes: |
 ## 이 글에서 다루지 않는 것
 - 출생연도별 납부 종료 시점 → [출생연도별 국민연금 한눈에 보기](/pension-asset/national-pension-age-by-birth-year)
 - 2027년 건강보험료(보험료율 7.19% 동결) → [퇴직 후 건강보험 비교](/pension-asset/health-insurance-dependent-retirement)
-- 2027년 국민연금 수령액 인상률(2027년 1월 발표 예정)
+- 받는 연금이 얼마나 오르는지 → [2027년 국민연금 인상률](/pension-asset/national-pension-increase-2027)
 
 ## 자주 묻는 질문
 내 기준소득월액과 정확한 보험료는 **국민연금공단(1355)**이나 고지서로 확인하세요.

@@ -73,3 +73,11 @@ rows:
     effectiveDate: "2026-12-07"
     checkedAt: 2026-12-07
     result: partial
+  - item: "2027년 국민연금 인상률 2.7% 예상"
+    value: "2026년 연간 소비자물가 상승률 2.7%(원문 확인)를 국민연금법 제51조② 산식에 적용한 예상치. 1월 심의위원회 확정 전"
+    agency: "국가데이터처"
+    document: "2026년 12월 및 연간 소비자물가동향(2026.12.31)"
+    url: "https://mods.go.kr/board.es?act=view&bid=213&list_no=448762&mid=a10301010000"
+    effectiveDate: "2026-12-31"
+    checkedAt: 2026-12-31
+    result: partial

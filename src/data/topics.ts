@@ -22,6 +22,7 @@ export const categoryTopics: Partial<Record<CategoryId, TopicGroup[]>> = {
       icon: 'calendar-days',
       slugs: [
         'changes-2027-pension-welfare',
+        'national-pension-increase-2027',
         'national-pension-premium-2027',
         'national-pension-payment-date-2027',
       ],
