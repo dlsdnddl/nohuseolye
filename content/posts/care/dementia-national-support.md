@@ -271,6 +271,7 @@ reviewNotes: |
 - 장기요양등급 신청 절차 자세히 → [장기요양등급 신청 방법](/care/long-term-care-grade-application)
 - 요양병원 간병비 → [요양병원 간병비 급여화](/care/nursing-hospital-caregiver-cost-coverage)
 - 병원비 본인부담상한제 등 → [부모님 병원비 지원제도](/care/medical-expense-support-parents)
+- 큰 병원비가 한꺼번에 나왔을 때 → [재난적의료비 지원 2027](/support/catastrophic-medical-expense-2027)
 - 치매 증상·진단 기준 같은 의학 정보, 치료제 효과, 민간 치매보험 상품
 
 ## 자주 묻는 질문

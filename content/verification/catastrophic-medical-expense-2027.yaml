@@ -1,0 +1,107 @@
+slug: catastrophic-medical-expense-2027
+checkedAt: 2027-01-01
+rows:
+  - item: "2027년 가구원 수별 건강보험료 기준(중위소득 100% 이하 직장 98,370~289,870원, 지역 22,430~239,120원, 혼합 163,320~300,600원), 재산세 과세표준 7억원 이하"
+    value: "고시 제2026-301호 별표 3 표 원문(hwpx)에서 직접 추출"
+    agency: "보건복지부"
+    document: "재난적의료비 지원을 위한 기준 등에 관한 고시 일부개정(제2026-301호) 별표 3"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493394"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "의료비 부담수준(1인 120·240·270·340만원, 2인 이상 160·370·450·530만원 / 개별심사 1인 820~1,310만원, 2인 이상 1,340~2,150만원), 2인 가구 보험료별 구간"
+    value: "고시 제2026-301호 별표 1·별표 2 표 원문(hwpx)"
+    agency: "보건복지부"
+    document: "같은 고시 별표 1·별표 2"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493394"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "지원 비율 70·60·50%, 개별심사 건강보험료 상한(직장 196,730~579,740원, 지역 139,450~590,220원), 2027.1.1 이후 진료(입원은 입원 시작일 기준)부터 적용"
+    value: "고시 제2026-301호 별표 4·별표 3의2, 부칙 제1조·제2조"
+    agency: "보건복지부"
+    document: "같은 고시 별표 3의2·별표 4·부칙"
+    url: "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493394"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "수급자·차상위 80만원, 연 5,000만원 한도, 1인실·요양병원(의료최고도 예외)·관리급여·2·3인실(중증 예외)·경증질환 제외, 지원위원회 의결"
+    value: "현행 고시 본문 제2조, 제3조제1항(80만원), 제4조제2항, 제6조제3항(5,000만원). 제2026-301호는 별표 1~4만 개정해 본문은 그대로"
+    agency: "국가법령정보센터"
+    document: "재난적의료비 지원을 위한 기준 등에 관한 고시(보건복지부고시 제2026-110호)"
+    url: "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000279918&chrClsCd=010201"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "수급자·차상위 80%, 지원금 10만원 미만 미지급, 입원·외래 합산 연 180일, 최종 진료 이전 1년 이내 의료비, 본인부담상한제 적용 급여는 지원 계산에서 제외, 긴급복지·보험금 차감"
+    value: "시행령 제3조제2항, 제11조, 제12조"
+    agency: "국민건강보험공단 법령정보"
+    document: "재난적의료비 지원에 관한 법률 시행령"
+    url: "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=476"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "퇴원일(최종 진료일) 다음 날부터 180일 이내 신청, 입원 중 직접지급 신청은 퇴원 3일(그 외 대상자 7일) 전"
+    value: "시행규칙 제2조제1항, 제5조제1항"
+    agency: "국민건강보험공단 법령정보"
+    document: "재난적의료비 지원에 관한 법률 시행규칙"
+    url: "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=477"
+    effectiveDate: "2025-09-19"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "가족 대리 신청(환자 동의), 환자 명의 지정계좌 지급"
+    value: "법 제10조제2항, 제14조제1항"
+    agency: "국민건강보험공단 법령정보"
+    document: "재난적의료비 지원에 관한 법률"
+    url: "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=475"
+    effectiveDate: "2026-12-10"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "처리 기간 30일(연장 시 60일)"
+    value: "시행규칙 별지 제1호서식 재난적의료비 지급신청서(2024.7.30 개정)"
+    agency: "국가법령정보센터"
+    document: "재난적의료비 지급신청서 서식"
+    url: "https://www.law.go.kr/LSW//flDownload.do?gubun=&flSeq=143027827&bylClsCd=110202"
+    effectiveDate: "2024-07-30"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "2026년 직장가입자 보험료 기준(92,180·150,960·192,650·233,480·271,660원), 간병비·도수치료·10만원 미만 진료비 제외, 구비서류, 보수 외 소득 합산"
+    value: "공단 리플릿(2026년 7월). 2027년판 리플릿은 아직 확인하지 못함"
+    agency: "국민건강보험공단"
+    document: "재난적의료비 지원사업 리플릿"
+    url: "https://www.nhis.or.kr/renewal_popup/poster/20260701_poster_longdesc_1.html"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2027-01-01
+    result: verified
+  - item: "건강보험이 안 되는 치과 보철·임플란트, 한방물리요법·한약첩약 제외"
+    value: "고시 제2조제3호가 요양급여기준 규칙 별표 2 제4호 일부·제7호를 제외 항목으로 지정. 별표 2 문구는 공단 비급여항목 안내로 대조"
+    agency: "국민건강보험공단"
+    document: "비급여항목(국민건강보험 요양급여의 기준에 관한 규칙 별표 2)"
+    url: "https://www.nhis.or.kr/static/html/wbma/c/wbmac0104.html"
+    effectiveDate: "2026-12-24"
+    checkedAt: 2027-01-01
+    result: partial
+  - item: "장기요양보험료를 뺀 건강보험료로 판단, 가구 범위(따로 사는 자녀 보험료 합산 여부)"
+    value: "장기요양보험료 제외는 복지로 서비스 안내 문구. 가구 범위는 고시가 '별도로 정한다'고만 해 확인하지 못했고 본문에서 공단 문의로 안내"
+    agency: "복지로"
+    document: "재난적의료비 지원 서비스 상세"
+    url: "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003247"
+    effectiveDate: "2027-01-01"
+    checkedAt: 2027-01-01
+    result: partial
+  - item: "65세 이상 건강보험 임플란트 본인부담금의 지원 대상 여부"
+    value: "2023년 공단 웹진에 지원 항목으로 표기. 현행 여부 미확인으로 본문에 그대로 밝힘"
+    agency: "국민건강보험공단"
+    document: "건강보험 웹진 2023년 2월호 '재난적의료비'"
+    url: "https://www.nhis.or.kr/static/alim/paper/oldpaper/202302/sub/18.html"
+    effectiveDate: "2023-02-01"
+    checkedAt: 2027-01-01
+    result: partial
+  - item: "계산 예시(2인 가구·직장 보험료 10만원: 480만원, 300만원)"
+    value: "고시 비율과 공단 지원금 계산식으로 직접 계산((1,000-200)×60%, (1,000-300-200)×60%)"
+    agency: "국민건강보험공단"
+    document: "재난적의료비 지원사업 리플릿 지원금 계산법"
+    url: "https://www.nhis.or.kr/renewal_popup/poster/20260701_poster_longdesc_1.html"
+    effectiveDate: "2026-07-01"
+    checkedAt: 2027-01-01
+    result: partial
